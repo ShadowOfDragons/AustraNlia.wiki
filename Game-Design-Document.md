@@ -1,2 +1,2 @@
-##  **[Introduction](https://github.com/ShadowOfDragons/TTGproject/wiki/Introduction)**
-## **[Mechanics](https://github.com/ShadowOfDragons/TTGproject/wiki/Mechanics)**
+###  **[Introduction](https://github.com/ShadowOfDragons/TTGproject/wiki/Introduction)**
+### **[Mechanics](https://github.com/ShadowOfDragons/TTGproject/wiki/Mechanics)**
