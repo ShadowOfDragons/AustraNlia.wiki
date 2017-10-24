@@ -1,4 +1,4 @@
-# **Mechanics:**
+# **Mechanics**
 
 **Basic:**
 * Movement: player can move across the scenario.
