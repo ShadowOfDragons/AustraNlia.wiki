@@ -27,4 +27,5 @@ All actions can be done using LMB and RMB on the scenario and UI provided.
 * Advance dialog: F, SPACEBAR, ENTER
 * Use item: 1, 2, 3, 4... (depends on slot)
 * Outline interactable: TAB
+* Pause menu: ESC
 
