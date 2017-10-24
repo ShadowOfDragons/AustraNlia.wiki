@@ -1,4 +1,4 @@
-# **Introduction:**
+# **Introduction**
 
 **Overview:**
 * **Type:** Graphic adventure, puzzle resolution, point & click, 1 Player.
