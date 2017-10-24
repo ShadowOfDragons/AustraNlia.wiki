@@ -1,4 +1,4 @@
-Welcome to the TTGproject wiki!
+Welcome to the Austra N'lia wiki!
 
 In here we will write down all the information and the progress of the project.
 
