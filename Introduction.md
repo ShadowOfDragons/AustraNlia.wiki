@@ -1,6 +1,6 @@
 # **Introduction**
 
-**Overview:**
+### **Overview:**
 * **Game title:** Austra N'lia
 * **Development team:** Totem Tree Games
 * **Type:** Graphic adventure, puzzle resolution, point & click, 1 Player.
@@ -12,11 +12,11 @@
 * **Controllers:** Mouse + Keyboard.
 * **Launch:** Mid 2018.
 
-**Gameplay:**
+### **Gameplay:**
 
 The objective is to reach the end of the level, solving all the puzzles and problems along the way. It is needed to interact with the environment and talks with the characters.
 
-**Synopsis:**
+### **Synopsis:**
 
 Chad Cosay is a junior journalist sent to Taramar, the capital of Austra’n lia, where he has to investigate why the bubble-forest from Witheller, his home, have stopped receiving maintenance. Since his father is the maintenance director in Taramar, Chad is the right person for the job.
 
