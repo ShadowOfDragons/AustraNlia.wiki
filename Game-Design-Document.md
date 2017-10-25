@@ -8,6 +8,12 @@ v1.0
 ### [Game Progress](https://github.com/ShadowOfDragons/AustraNlia/wiki/Game-Progress)
 ### [Characters (Datasheet)](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet))
 ### [Items](https://github.com/ShadowOfDragons/AustraNlia/wiki/Items)
+### [Script](https://github.com/ShadowOfDragons/AustraNlia/wiki/Script)
+### [Achievements](https://github.com/ShadowOfDragons/AustraNlia/wiki/Achievements)
+### [Music and Sounds](https://github.com/ShadowOfDragons/AustraNlia/wiki/Music-and-sounds)
+### [Concept Art](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art)
+### [Team Members](https://github.com/ShadowOfDragons/AustraNlia/wiki/Team-Members)
+### [Production Details](https://github.com/ShadowOfDragons/AustraNlia/wiki/Production-Details)
 
 
 
