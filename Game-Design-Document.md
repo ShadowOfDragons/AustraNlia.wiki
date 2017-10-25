@@ -5,5 +5,7 @@ v1.0
 ### [Game States](https://github.com/ShadowOfDragons/AustraNlia/wiki/Game-States)
 ### [Interfaces](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces)
 ### [Levels](https://github.com/ShadowOfDragons/AustraNlia/wiki/Levels)
+### [Game Progress](https://github.com/ShadowOfDragons/AustraNlia/wiki/Game-Progress)
+
 
 
