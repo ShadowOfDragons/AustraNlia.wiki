@@ -4,7 +4,7 @@
 
 Appears at the start of the game, after the logos.
 
-**Displays:**
+### **Displays:**
 * Game title
 * New game button
 * Load game button
@@ -15,7 +15,7 @@ Appears at the start of the game, after the logos.
 * Characters striking a pose in the background
 * Menu music
 
-**Posible actions:**
+### **Posible actions:**
 * Start a new game
 * Load a saved game
 * Access "Options" menu
@@ -28,7 +28,7 @@ Appears at the start of the game, after the logos.
 
 Appears if used the "Options" button in the Main menu or the Pause menu.
 
-**Displays:**
+### **Displays:**
 * Shaded background of the last screen
 * A box with all the title options and buttons inside
 * Change resolution buttons
@@ -38,7 +38,7 @@ Appears if used the "Options" button in the Main menu or the Pause menu.
 * Accept & Cancel buttons
 * Options titles
 
-**Posible actions:**
+### **Posible actions:**
 * Change resolution to 800 x 600, 1280 x 720 or 1920 x 1080
 * Change language to English, Spanish or Catalan
 * Change volume from 0 to 10
@@ -52,7 +52,7 @@ Appears if used the "Options" button in the Main menu or the Pause menu.
 
 Appears if used the "New game" or "Load game" buttons in the Main menu.
 
-**Displays:**
+### **Displays:**
 * Current area background scenario
 * Characters
 * Inventory bar
@@ -63,7 +63,7 @@ If RMB is pressed: Open wheel action menu
 
 If TAB is pressed: Outline interactable objects
 
-**Posible actions:**
+### **Posible actions:**
 * Walk around the scenario
 * Open action wheel menu
 * Talk with characters
@@ -80,14 +80,14 @@ If TAB is pressed: Outline interactable objects
 
 Appears when using the "Talk" action from the wheel action menu with a character.
 
-**Displays:**
+### **Displays:**
 * Shaded background of gameplay screen
 * Characters' images
 * Characters' names
 * Characters ' dialogs
 * Choices
 
-**Posible actions:**
+### **Posible actions:**
 * Advance text
 * Select choices
 
@@ -99,7 +99,7 @@ If the conversation is over, returns to Gameplay screen.
 
 Appears when ESC is pressed or the tablet icon is pressed with LMB.
 
-**Displays:**
+### **Displays:**
 * Current objective
 * Clues
 * Characters' thoughts
@@ -109,7 +109,7 @@ Appears when ESC is pressed or the tablet icon is pressed with LMB.
 * Options button
 * Exit to menu button
 
-**Posible actions:**
+### **Posible actions:**
 * Unpause
 * Save game
 * Load game
