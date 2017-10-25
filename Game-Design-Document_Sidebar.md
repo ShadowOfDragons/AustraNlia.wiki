@@ -1,3 +1,5 @@
+### [Game Design Document](https://github.com/ShadowOfDragons/AustraNlia/wiki/Game-Design-Document)
+
 [Introduction](https://github.com/ShadowOfDragons/TTGproject/wiki/Introduction)
 
 [Mechanics](https://github.com/ShadowOfDragons/TTGproject/wiki/Mechanics)
