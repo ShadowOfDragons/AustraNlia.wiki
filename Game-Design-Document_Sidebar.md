@@ -1,3 +1,7 @@
+[Introduction](https://github.com/ShadowOfDragons/TTGproject/wiki/Introduction)
+
+[Mechanics](https://github.com/ShadowOfDragons/TTGproject/wiki/Mechanics)
+
 [Game States](https://github.com/ShadowOfDragons/AustraNlia/wiki/Game-States)
 
 [Interfaces](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces)
