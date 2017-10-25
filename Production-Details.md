@@ -4,4 +4,4 @@
 
 **End date:** Mid June 2018
 
-**Budget:** Free :'c and our time
+**Budget:** Free
