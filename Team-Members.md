@@ -4,16 +4,16 @@
 2D general artist, animator and writer.
 
 **Contact:**
-* **E-mail:**
-* **Porfolio:**
+* **E-mail:** blannaze@gmail.com
+* **Porfolio:** https://www.artstation.com/blannaze
 
 ## Laura Cobo
 
 Enviroment artist, animator and UI programmer.
 
 **Contact:**
-* **E-mail:**
-* **Porfolio:**
+* **E-mail:** lcoboruiz@gmail.com
+* **Porfolio:** https://github.com/LauraCoboRuiz
 
 ## Zoé González
 
