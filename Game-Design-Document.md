@@ -7,6 +7,8 @@ v1.0
 ### [Levels](https://github.com/ShadowOfDragons/AustraNlia/wiki/Levels)
 ### [Game Progress](https://github.com/ShadowOfDragons/AustraNlia/wiki/Game-Progress)
 ### [Characters (Datasheet)](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet))
+### [Items](https://github.com/ShadowOfDragons/AustraNlia/wiki/Items)
+
 
 
 
