@@ -6,6 +6,7 @@ v1.0
 ### [Interfaces](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces)
 ### [Levels](https://github.com/ShadowOfDragons/AustraNlia/wiki/Levels)
 ### [Game Progress](https://github.com/ShadowOfDragons/AustraNlia/wiki/Game-Progress)
+### [Characters (Datasheet)](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet))
 
 
 
