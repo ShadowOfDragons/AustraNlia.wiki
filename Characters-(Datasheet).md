@@ -3,10 +3,11 @@
 ### Chad Cosay:
 * **Description:** 
 
-Chad has not left Witheller (his home town) in his entire life, he had no motive to do so, at least until he find a job as a junior journalist, not because he was good at something special, it was simply because his father, Jinrus Salbun, who have a different lastname because it doesn't wanted that Chad had Salbun related to him, a long story we could tell someday, but not now. Jinrus knows something about the inminent disaster that could devastate Witheller and the Journal where Chad works, wants the exclusive, so they sent Chad to Taramar, the most important city in Austra n'lia, where his father works to try to get some information. 
+He is a man about twenty five years old, not very tall, with blue eyes and red-haired. He wears a short brown jacket, a gray shirt, brown jeans 
 
-He is a man about twenty five years old, not very tall, with blue eyes and red-haired. He wears a short brown jacket, 
 * **Concept:**
+
+Chad has not left Witheller (his home town) in his entire life, he had no motive to do so, at least until he find a job as a junior journalist, not because he was good at something special, it was simply because his father, Jinrus Salbun, who have a different lastname because it doesn't wanted that Chad had Salbun related to him, a long story we could tell someday, but not now. Jinrus knows something about the inminent disaster that could devastate Witheller and the Journal where Chad works, wants the exclusive, so they sent Chad to Taramar, the most important city in Austra n'lia, where his father works to try to get some information. 
 * **Appearances:**
 * **Abilities:**
 * **Items:**
