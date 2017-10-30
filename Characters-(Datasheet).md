@@ -33,7 +33,13 @@ He is one of the two playable characters. The player will be able to switch betw
 * **Description:**
 
 Íca is the second playable character. She is a human woman with unknown age, but she looks about thirty years old. She is an average height, with each eye of a different color, the right is green and the left blue. Her hair is light purple with a strange metallic decoration that sometimes glows in a bluish light. Her clothes are a bit uncommon, a dark blue jacket with a greenish shirt, in her arms she wears a white sleeves that are not attached to the other parts of her clothes. Her trousers are shorts and she wears a grayish hosiery with blue details. Her shoes are white and dark gray.
+
 * **Concept:**
+
+Íca is not her real name, that doesn't mean she has amnesia, she suffers from the opposite. Due a misterious event, she is able to remember things, people and places where she have never been, that's why she often confuses facts like her own name. She is not really sure to know who she really is, because she feels like she has been another person several times. Íca is the word she is sure that someone or something used to refer to her, so she uses this word to call herself. 
+
+She appeared in Taramar without knowing why, she olny had a omni-Pad and a photography of her with someone called "Dan Moirom", she knows his name because the photo is signed. Íca has to find that man, at least to discover if he knows something about her, but she has been treated like a crazy woman several times when she tried to explain to someone what happens to her, so most people know about Íca like an insane woman.
+
 * **Appearances:**
 * **Abilities:**
 * **Items:**
