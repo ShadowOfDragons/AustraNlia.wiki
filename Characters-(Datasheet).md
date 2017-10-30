@@ -17,13 +17,15 @@ He is the first playable character, so he will be almost in every scene. His fir
 
 * **Abilities:**
 
-He has an excellent ability to make other people talk, let it be in a good way or a bad way. He can show people some items of interest to make them share vital information.
+He has an excellent ability to make other people talk, let it be in a good way or a bad way. He can show people some items of interest to make them share vital information. He's also the only person who can see the misterious entity known as Gaedhbaal.
 
 * **Items:**
 
-Chad owns a omni-Pad that helps him to know what items he has right now (it doesn't matter if it is given to Chad or "borrowed"). The omni-Pad also gives information about other characters and the main objetive with some tips.
+Chad owns a omni-Pad that shows him information about the items he has right now (it doesn't matter if it is given to Chad or "borrowed"). The omni-Pad also gives information about other characters and the main objetive plus some tips.
 
 * **Playability:**
+
+He is a playable character.
 
 //TODO Add images (moodboard, references, final concept)
 
