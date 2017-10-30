@@ -36,12 +36,18 @@ He is one of the two playable characters. The player will be able to switch betw
 
 * **Concept:**
 
-Íca is not her real name, that doesn't mean she has amnesia, she suffers from the opposite. Due a misterious event, she is able to remember things, people and places where she have never been, that's why she often confuses facts like her own name. She is not really sure to know who she really is, because she feels like she has been another person several times. Íca is the word she is sure that someone or something used to refer to her, so she uses this word to call herself. 
+Íca is not her real name, that doesn't mean she has amnesia, she suffers from the opposite. Due a misterious event, she is able to remember things, people and places where she have never been or met, that's why she often confuses facts like her own name. She is not really sure to know who she really is, because she feels like she has been another person several times. Íca is the word she is sure that someone or something used to refer to her, so she uses this word to call herself. 
 
-She appeared in Taramar without knowing why, she olny had a omni-Pad and a photography of her with someone called "Dan Moirom", she knows his name because the photo is signed. Íca has to find that man, at least to discover if he knows something about her, but she has been treated like a crazy woman several times when she tried to explain to someone what happens to her, so most people know about Íca like an insane woman.
+She appeared in Taramar without knowing why, she only had a omni-Pad and a photography of her with someone called "Dan Moirom", she knows his name because the photo is signed. Íca has to find that man, at least to discover if he knows something about her, but she has been treated like a crazy woman several times when she tried to explain to someone what happens to her, so most people know about Íca like an insane woman.
 
 * **Appearances:**
+
+Íca first appareance will be in Taramar, when Chad arrives there, then she will become playable, so she will keeping appearing in almost every scenario.
+
 * **Abilities:**
+
+She has a set really strange abilities, she is able to read minds if the person allows her to do it or the objective is caught off guard. Íca can search for a bunch of usefull items with her mind, but she may get tired to use her abilities if done often.
+
 * **Items:**
 * **Playability:**
 
