@@ -49,7 +49,12 @@ She appeared in Taramar without knowing why, she only had a omni-Pad and a photo
 She has a set really strange abilities, she is able to read minds if the person allows her to do it or the objective is caught off guard. Íca can search for a bunch of usefull items with her mind, but she may get tired to use her abilities if done often.
 
 * **Items:**
+
+She has an omni-Pad, like Chad. It has no difference with the one that owns Chad, but she can see how much "power" she has before getting tired of using her powers.
+
 * **Playability:**
+
+She is a playable character once the player have passed the tutorial. Since that moment, she can be switched with Chad to complement their abilities.
 
 //TODO Add images (moodboard, references, final concept)
 
