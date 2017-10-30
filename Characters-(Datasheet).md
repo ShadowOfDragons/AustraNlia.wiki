@@ -17,9 +17,12 @@ He is the first playable character, so he will be almost in every scene. His fir
 
 * **Abilities:**
 
-He has and excellent ability to make other people talk, let it be in a good way or a bad way. He has the advantage 
+He has an excellent ability to make other people talk, let it be in a good way or a bad way. He can show people some items of interest to make them share vital information.
 
 * **Items:**
+
+Chad owns a omni-Pad that helps him to know what items he has right now (it doesn't matter if it is given to Chad or "borrowed"). The omni-Pad also gives information about other characters and the main objetive with some tips.
+
 * **Playability:**
 
 //TODO Add images (moodboard, references, final concept)
