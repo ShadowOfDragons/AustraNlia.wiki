@@ -17,7 +17,7 @@ He is the first playable character, so he will be almost in every scene. His fir
 
 * **Abilities:**
 
-He has an excellent ability to make other people talk, let it be in a good way or a bad way. He can show people some items of interest to make them share vital information. He's also the only person who can see the misterious entity known as Gaedhbaal.
+He has an excellent ability to make other people talk, let it be in a good way or a bad way. He can show people some items of interest to make them share vital information. He's also the only person who can see the misterious entity known as Gaedhbaal and ask them questions and tips about other characters and their actions.
 
 * **Items:**
 
@@ -25,9 +25,7 @@ Chad owns a omni-Pad that shows him information about the items he has right now
 
 * **Playability:**
 
-He is one of the two playable characters. The player will be able to switch between Chad and the other one, Íca. Each character have it's owns abilities that complements the other, making that switch characters opens a new ways to solve problems and get different information. He could talk to Gaedhbaal, the entity that only he can see to ask him some questions and tips about what to do or some characters.
-
-He is a playable character.
+He is one of the two playable characters. The player will be able to switch between Chad and the other one, Íca. Each character has their own abilities that complements the other, so they open new ways to solve problems and get different information.
 
 //TODO Add images (moodboard, references, final concept)
 
