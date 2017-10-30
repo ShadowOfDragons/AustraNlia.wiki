@@ -3,7 +3,7 @@
 ### Chad Cosay:
 * **Description:** 
 
-Chad is one of the two playable characters in the game. He is a human caucasian man about twenty five years old, not very tall and with blue eyes. He has a goatee red as his hair, with a blue lock of hair that ends in a top knot. He wears a short brown jacket, a gray shirt, dark brown trousers with orange details, like almost everything in his clothing, his boots are light brown and the shoe itself is orange with a bit of gray.
+Chad is one of the two playable characters in the game. He is a human man about twenty five years old, not very tall and with blue eyes. He has a goatee red as his hair, with a blue lock of hair that ends in a top knot. He wears a short brown jacket, a gray shirt, dark brown trousers with orange details, like almost everything in his clothing, his boots are light brown and the shoe itself is orange with a bit of gray.
 
 * **Concept:**
 
@@ -31,6 +31,8 @@ He is one of the two playable characters. The player will be able to switch betw
 
 ### Íca (Valisa Beltte):
 * **Description:**
+
+Íca is the second playable character. She is a human woman with unknown age, but she looks about thirty years old. She is an average height, with each eye of a different color, the right is green and the left blue. Her hair is light purple with a strange metallic decoration that sometimes glows in a bluish light. Her clothes are a bit uncommon, a dark blue jacket with a greenish shirt, in her arms she wears a white sleeves that are not attached to the other parts of her clothes. Her trousers are shorts and she wears a grayish hosiery with blue details. Her shoes are white and dark gray.
 * **Concept:**
 * **Appearances:**
 * **Abilities:**
