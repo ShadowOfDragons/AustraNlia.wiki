@@ -25,7 +25,7 @@ Chad owns a omni-Pad that shows him information about the items he has right now
 
 * **Playability:**
 
-He is one of the two playable characters. The player will be able to switch between Chad and the other one, Íca. Each character have it's owns abilities that complements the other, making that switch characters opens a new ways to solve problems and get different information.
+He is one of the two playable characters. The player will be able to switch between Chad and the other one, Íca. Each character have it's owns abilities that complements the other, making that switch characters opens a new ways to solve problems and get different information. He could talk to Gaedhbaal, the entity that only he can see to ask him some questions and tips about what to do or some characters.
 
 He is a playable character.
 
