@@ -3,18 +3,22 @@
 ### Chad Cosay:
 * **Description:** 
 
-Chad is one of the two playable characters that will be in the game. He is a human caucasian man about twenty five years old, not very tall and with blue eyes. He has a goatee red as his hair, that has a blue lock of hair that ends with a top knot. He wears a short brown jacket, a gray shirt, dark brown trousers with orange details, like almost everything in his clothing, his boots are light brown and the shoe itself is orange with a bit of gray.
+Chad is one of the two playable characters in the game. He is a human caucasian man about twenty five years old, not very tall and with blue eyes. He has a goatee red as his hair, with a blue lock of hair that ends in a top knot. He wears a short brown jacket, a gray shirt, dark brown trousers with orange details, like almost everything in his clothing, his boots are light brown and the shoe itself is orange with a bit of gray.
 
 * **Concept:**
 
-Chad has not left Witheller (his home town) in his entire life, he had no motive to do so, at least until he find a job as a junior journalist, not because he was good at something special, it was simply because his father, Jinrus Salbun, who have a different lastname because it doesn't wanted that Chad had Salbun related to him, a long story we could tell someday, but not now. Jinrus knows something about the inminent disaster that could devastate Witheller and the journal where Chad works, wants the exclusive, so they sent Chad to Taramar, the most important city in Austra n'lia, where his father works, to try to gather some information. 
+Chad hasn't left Witheller (his home town) in his entire life, he never had a reason to do so, at least until he found a job as a junior journalist. Jinrus Salbun, his father, knows something about the inminent disaster that threatens Witheller, and the newspaper where Chad works wants to have the exclusive. Chad is sent to Taramar, the most important city in Austra N'lia and where his father works, to obtain information.
+
+Chad doesn't have Jinrus lastname because his father didn't want the name "SalbunW related to his son. The reason of this is a story for another day.
+
 * **Appearances:**
 
-He is the forst playable character, so he will be almost in every scene. His first appareance is at the beginning of the game, where he is accepting his first job at the journal. Once he leaves the journal, he will appear at Taramar and will keep being present in the scenes as: The Bubble-Forest entrance, Dan Moirom's fan club and Gremore's house.
+He is the first playable character, so he will be almost in every scene. His first appareance is at the beginning of the game, where he is accepting his first job at the newspaper's office. Once he leaves, he will appear at Taramar and will keep being present in the scenes as: The Bubble-Forest entrance, Dan Moirom's fan club and Gremore's house.
 
 * **Abilities:**
 
-He has and excellent ability to make other people talk, it could be in a good or in a not that good way. He has the advantage 
+He has and excellent ability to make other people talk, let it be in a good way or a bad way. He has the advantage 
+
 * **Items:**
 * **Playability:**
 
