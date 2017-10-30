@@ -38,6 +38,8 @@ He is one of the two playable characters. The player will be able to switch betw
 * **Playability:**
 
 //TODO Add images (moodboard, references, final concept)
+
+
 ![Ica Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_character_02.png)
 
 ### Félix Gremore:
