@@ -3,7 +3,7 @@
 ### Chad Cosay:
 * **Description:** 
 
-He is a man about twenty five years old, not very tall, with blue eyes and red-haired. He wears a short brown jacket, a gray shirt, brown jeans 
+He is a human caucasian man about twenty five years old, not very tall and with blue eyes. He has a goatee red as his hair, that has a blue lock of hair that ends with a top knot. He wears a short brown jacket, a gray shirt, dark brown trousers with orange details, like almost everything in his clothing, his boots are light brown and the shoe itself is orange with a bit of gray.
 
 * **Concept:**
 
