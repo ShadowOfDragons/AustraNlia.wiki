@@ -11,7 +11,10 @@ Chad has not left Witheller (his home town) in his entire life, he had no motive
 * **Appearances:**
 
 He is the forst playable character, so he will be almost in every scene. His first appareance is at the beginning of the game, where he is accepting his first job at the journal. Once he leaves the journal, he will appear at Taramar and will keep being present in the scenes as: The Bubble-Forest entrance, Dan Moirom's fan club and Gremore's house.
+
 * **Abilities:**
+
+He has and excellent ability to make other people talk, it could be in a good or in a not that good way. He has the advantage 
 * **Items:**
 * **Playability:**
 
