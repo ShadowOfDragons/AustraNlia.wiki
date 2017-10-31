@@ -65,7 +65,13 @@ She is a playable character once the player have passed the tutorial. Since that
 
 ### Félix Gremore:
 * **Description:**
+
+
+
 * **Concept:**
+
+He is the Referent of the century, Gremore is synonym of innovation. He is the responsible of almost every great invent during the lasts forty years, but his most known creation is, by far, the teletransporter. The same creation that made him extremely famous, made him miserable, because he lost everything he cared about to be able to achieve the teletransport. 
+
 * **Appearances:**
 * **Abilities:**
 * **Items:**
