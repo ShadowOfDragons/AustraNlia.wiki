@@ -66,15 +66,25 @@ She is a playable character once the player have passed the tutorial. Since that
 ### Félix Gremore:
 * **Description:**
 
+Gremore is a non playable character, his hair is gray...
 
 
 * **Concept:**
 
-He is the Referent of the century, Gremore is synonym of innovation. He is the responsible of almost every great invent during the lasts forty years, but his most known creation is, by far, the teletransporter. The same creation that made him extremely famous, made him miserable, because he lost everything he cared about to be able to achieve the teletransport. 
+He is the Referent of the century, Gremore is synonym of innovation. He is the responsible of almost every great invent during the lasts forty years, but his most known creation is, by far, the teletransporter. The same creation that made him extremely famous, made him miserable, because he lost everything he cared about to be able to achieve the teletransport. And he regrets. A lot. Due this, he disappeared and no one knew about him any more.
 
 * **Appearances:**
+
+His first appareance is in his own house, when Íca and Chad get their secret direction from Jinrus Salbun, Chad's father.
+
 * **Abilities:**
+
+He has no special abilities, well, he was once the most glamurous man in earth, if that counts.
+
 * **Items:**
+
+He is in possession of Sprüd's mechanical arms because he have to repair them, someday, sometime. 
+
 * **Playability:**
 
 //TODO Add images (moodboard, references, final concept)
