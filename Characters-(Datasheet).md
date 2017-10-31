@@ -98,13 +98,18 @@ He is Félix Gremore, but with thirty years less. He used to wear makeup around 
 
 * **Concept:**
 
-He 
+He was the super star at everything, he designed his own clothes and his own brand, he made music, films and series. He even had time to create the most innovative mechanical invents. Everyone knew about the Great Dan Moirom, and almost everyone admired him.
+
+When Gremore finished the teletransport, and he lost everything, he retired Dan Moriom, his fans went crazy, and started to speculate about were he went, because there were a rumor about Dan Moirom and Gremre, it was about that they were different persons so Gremore couldn't "kill" The Great Dan Moirom.
 
 * **Appearances:**
 
-
+In Taramar, when Chad meets Íca, she shows him a photography of him and her together, this is the only time he appears, but not the last time they mention him.
 
 * **Abilities:**
+
+He is the most charismatic super star in the lasts ten years.
+
 * **Items:**
 * **Playability:**
 
