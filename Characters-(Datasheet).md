@@ -1,6 +1,10 @@
 # Characters (Datasheet)
 
-### Chad Cosay:
+Table of content | 
+---------------- | 
+[Chad Cosay](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#chad-cosay)
+
+## Chad Cosay:
 * **Description:** 
 
 Chad is one of the two playable characters in the game. He is a human man about twenty five years old, not very tall and with blue eyes. He has a goatee red as his hair, with a blue lock of hair that ends in a top knot. He wears a short brown jacket, a gray shirt, dark brown trousers with orange details, like almost everything in his clothing, his boots are light brown and the shoe itself is orange with a bit of gray.
@@ -31,7 +35,7 @@ He is one of the two playable characters. The player will be able to switch betw
 
 ![Chad Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_character_01.png)
 
-### Íca (Valisa Beltte):
+## Íca (Valisa Beltte):
 * **Description:**
 
 Íca is the second playable character. She is a human woman with unknown age, but she looks about thirty years old. She is average height and has each eye of a different color, the right is green and the left blue. Her hair is light purple with a strange metallic decoration that sometimes glows in a bluish light. Her clothes are a bit uncommon, a dark blue jacket with a greenish shirt, in her arms she wears a white sleeves that are not attached to the other parts of her clothes. Her trousers are shorts and she wears a grayish hosiery with blue details. Her shoes are white and dark gray.
@@ -63,7 +67,7 @@ She is a playable character once the player have passed the tutorial. Since that
 
 ![Ica Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_character_02.png)
 
-### Félix Gremore:
+## Félix Gremore:
 * **Description:**
 
 Gremore is a non playable character, his hair is gray...
@@ -91,7 +95,7 @@ He is not a playable character. His objective is to give important information t
 
 //TODO Add images (moodboard, references, final concept)
 
-### Dan Moirom:
+## Dan Moirom:
 * **Description:**
 
 He is Félix Gremore celebrity persona, but with thirty years less. His hair was long and red, and he wore extravagant clothes and lots of accessories. His costume included: a blue bandana, a blue necklace, a purple stylized cloak, a light purple shirt, a dark purple vest, a white and black tie hanging on the soulder, black pants with blue leopard dots along the legs, and purple boots with white and black details.
@@ -118,7 +122,7 @@ Dan Moirom is not a playable character. His photography will lead Íca and Chad 
 
 //TODO Add images (moodboard, references, final concept)
 
-### Jinrus Salbun:
+## Jinrus Salbun:
 * **Description:**
 
 He is identical to Chad, but looks older than him. The only trait they dont share is the color of his hair, which is light brown. 
@@ -145,7 +149,7 @@ Not playable. He is needed to obtain information about the bubble forests and th
 
 //TODO Add images (moodboard, references, final concept)
 
-### Mierins Sprüd:
+## Mierins Sprüd:
 * **Description:**
 
 
@@ -172,7 +176,7 @@ He's not a playable character. His purpose is to boss around Chad, making him re
 
 //TODO Add images (moodboard, references, final concept)
 
-### Gaedhbaal:
+## Gaedhbaal:
 * **Description:**
 
 A strange entity. They look like a fat brown cat, with an orange mane. Their four eyes are crimson red and has two horns coming out the mane on their head. 
