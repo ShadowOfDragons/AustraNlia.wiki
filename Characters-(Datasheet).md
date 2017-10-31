@@ -121,7 +121,13 @@ Dan Moirom is not a playable character. His photography will lead Íca and Chad 
 
 ### Jinrus Salbun:
 * **Description:**
+
+He is a man identical to Chad, but in his older version, one of the only things that they do not look alike is the color of his hair that is light brown. 
+
 * **Concept:**
+
+
+
 * **Appearances:**
 * **Abilities:**
 * **Items:**
