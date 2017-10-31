@@ -87,12 +87,23 @@ He is in possession of Sprüd's mechanical arms because he have to repair them, 
 
 * **Playability:**
 
+He is not a playable character. His objective is to give important information to Chad and Íca, but it won't be free, the pair will have to think how to do it.
+
 //TODO Add images (moodboard, references, final concept)
 
 ### Dan Moirom:
 * **Description:**
+
+He is Félix Gremore, but with thirty years less. He used to wear makeup around his eyes, his hair was long and red haired hair, with a lot of accessories, like a blue bandana, a blue necklace, purple stylized cloak, a shirt light purple with a dark purple vest, a white and black tie in the shoulder, black pants with blue leopard dots along the leg, to finish his boots were purple, white with some black details.
+
 * **Concept:**
+
+He 
+
 * **Appearances:**
+
+
+
 * **Abilities:**
 * **Items:**
 * **Playability:**
