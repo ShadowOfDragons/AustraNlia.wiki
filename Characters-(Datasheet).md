@@ -111,7 +111,11 @@ In Taramar, when Chad meets Íca, she shows him a photography of him and her tog
 He is the most charismatic super star in the lasts ten years.
 
 * **Items:**
+
+Nothing more interesting than his color changing cloth tied to his finger.
+
 * **Playability:**
+Dan Moirom is not a playable character. His photography will lead Íca and Chad trought Taramar to meet Félix Gremore, himself, but older.
 
 //TODO Add images (moodboard, references, final concept)
 
