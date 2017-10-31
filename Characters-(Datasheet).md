@@ -29,6 +29,8 @@ He is one of the two playable characters. The player will be able to switch betw
 
 //TODO Add images (moodboard, references, final concept)
 
+![Ica Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_character_01.png)
+
 ### Íca (Valisa Beltte):
 * **Description:**
 
