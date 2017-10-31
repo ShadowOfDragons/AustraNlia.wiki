@@ -29,26 +29,26 @@ He is one of the two playable characters. The player will be able to switch betw
 
 //TODO Add images (moodboard, references, final concept)
 
-![Ica Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_character_01.png)
+![Chad Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_character_01.png)
 
 ### Íca (Valisa Beltte):
 * **Description:**
 
-Íca is the second playable character. She is a human woman with unknown age, but she looks about thirty years old. She is an average height, with each eye of a different color, the right is green and the left blue. Her hair is light purple with a strange metallic decoration that sometimes glows in a bluish light. Her clothes are a bit uncommon, a dark blue jacket with a greenish shirt, in her arms she wears a white sleeves that are not attached to the other parts of her clothes. Her trousers are shorts and she wears a grayish hosiery with blue details. Her shoes are white and dark gray.
+Íca is the second playable character. She is a human woman with unknown age, but she looks about thirty years old. She is average height and has each eye of a different color, the right is green and the left blue. Her hair is light purple with a strange metallic decoration that sometimes glows in a bluish light. Her clothes are a bit uncommon, a dark blue jacket with a greenish shirt, in her arms she wears a white sleeves that are not attached to the other parts of her clothes. Her trousers are shorts and she wears a grayish hosiery with blue details. Her shoes are white and dark gray.
 
 * **Concept:**
 
-Íca is not her real name, that doesn't mean she has amnesia, she suffers from the opposite. Due a misterious event, she is able to remember things, people and places where she have never been or met, that's why she often confuses facts like her own name. She is not really sure to know who she really is, because she feels like she has been another person several times. Íca is the word she is sure that someone or something used to refer to her, so she uses this word to call herself. 
+Íca is not her real name, but it's the one she's more familiar with. Due a misterious event, she is able to remember things, people and places where she has never been or met, that's why she often confuses facts like her own name. She doesn't trust herself to know her own identity because she feels like she has been another person several times. 
 
-She appeared in Taramar without knowing why, she only had a omni-Pad and a photography of her with someone called "Dan Moirom", she knows his name because the photo is signed. Íca has to find that man, at least to discover if he knows something about her, but she has been treated like a crazy woman several times when she tried to explain to someone what happens to her, so most people know about Íca like an insane woman.
+She appeared in Taramar without knowing why, with only an omni-Pad and a photography of herself with someone called "Dan Moirom", she knows his name because the photo is signed. Íca has to find that man, to discover if he knows something about her, but she has been treated like a crazy woman several times when she tried to explain to someone what happened to her, so most people know about Íca like an insane woman.
 
 * **Appearances:**
 
-Íca first appareance will be in Taramar, when Chad arrives there, then she will become playable, so she will keeping appearing in almost every scenario.
+Íca's first appareance will be in Taramar, when Chad arrives to search for his father. After a brief conversation, she joins him and becomes playable, so she will keeping appearing in almost every scenario.
 
 * **Abilities:**
 
-She has a set really strange abilities, she is able to read minds if the person allows her to do it or the objective is caught off guard. Íca can search for a bunch of usefull items with her mind, but she may get tired to use her abilities if done often.
+She has a set of really strange abilities like, being able to read minds if the person allows her to do it or her target is caught off guard. Íca can search for a bunch of usefull items with her mind, but she may get tired to use her abilities if done often.
 
 * **Items:**
 
@@ -71,7 +71,7 @@ Gremore is a non playable character, his hair is gray...
 
 * **Concept:**
 
-He is the Referent of the century, Gremore is synonym of innovation. He is the responsible of almost every great invent during the lasts forty years, but his most known creation is, by far, the teletransporter. The same creation that made him extremely famous, made him miserable, because he lost everything he cared about to be able to achieve the teletransport. And he regrets. A lot. Due this, he disappeared and no one knew about him any more.
+He is the Referent of the century, Gremore is synonym of innovation. He is the responsible of almost every great invention for the lasts forty years, but his most known creation is, by far, the teletransporter. The same creation that made him extremely famous, made him miserable, because he lost everything he cared about to be able to complete the teletransporter. And he regrets. A lot. Due this, he disappeared and no one knew about him any more.
 
 * **Appearances:**
 
@@ -79,28 +79,28 @@ His first appareance is in his own house, when Íca and Chad get their secret di
 
 * **Abilities:**
 
-He has no special abilities, well, he was once the most glamurous man in earth, if that counts.
+He has no special abilities, except, he was once the most glamurous man in earth, if that counts.
 
 * **Items:**
 
-He is in possession of Sprüd's mechanical arms because he have to repair them, someday, sometime. 
+He is in possession of Sprüd's mechanical arms because he was tasked with their repair. He will do it someday, sometime. 
 
 * **Playability:**
 
-He is not a playable character. His objective is to give important information to Chad and Íca, but it won't be free, the pair will have to think how to do it.
+He is not a playable character. His objective is to give important information to Chad and Íca, but it won't be free, the pair will have to convince him to reveal the information.
 
 //TODO Add images (moodboard, references, final concept)
 
 ### Dan Moirom:
 * **Description:**
 
-He is Félix Gremore, but with thirty years less. He used to wear makeup around his eyes, his hair was long and red haired hair, with a lot of accessories, like a blue bandana, a blue necklace, purple stylized cloak, a shirt light purple with a dark purple vest, a white and black tie in the shoulder, black pants with blue leopard dots along the leg, to finish his boots were purple, white with some black details.
+He is Félix Gremore celebrity persona, but with thirty years less. His hair was long and red, and he wore extravagant clothes and lots of accessories. His costume included: a blue bandana, a blue necklace, a purple stylized cloak, a light purple shirt, a dark purple vest, a white and black tie hanging on the soulder, black pants with blue leopard dots along the legs, and purple boots with white and black details.
 
 * **Concept:**
 
-He was the super star at everything, he designed his own clothes and his own brand, he made music, films and series. He even had time to create the most innovative mechanical invents. Everyone knew about the Great Dan Moirom, and almost everyone admired him.
+He was the super star at everything, he designed his own clothes and had his own brand, he made music, films and series. He even had time to create the most innovative mechanical invents. Everyone knew about the Great Dan Moirom, and almost everyone admired him.
 
-When Gremore finished the teletransport, and he lost everything, he retired Dan Moriom, his fans went crazy, and started to speculate about were he went, because there were a rumor about Dan Moirom and Gremre, it was about that they were different persons so Gremore couldn't "kill" The Great Dan Moirom.
+When Gremore finished the teletransport, and he lost everything, he retired Dan Moriom and desapeared from the public eye. His fans went crazy, and started to speculate about were he went, because there were a rumor about Dan Moirom and Gremore being the same person, thereby Gremore couldn't "kill" Dan Moirom.
 
 * **Appearances:**
 
@@ -111,18 +111,17 @@ In Taramar, when Chad meets Íca, she shows him a photography of him and her tog
 He is the most charismatic super star in the lasts ten years.
 
 * **Items:**
-
-Nothing more interesting than his color changing cloth tied to his finger.
+His color changing cloth tied to his finger.
 
 * **Playability:**
-Dan Moirom is not a playable character. His photography will lead Íca and Chad trought Taramar to meet Félix Gremore, himself, but older.
+Dan Moirom is not a playable character. His photography will lead Íca and Chad trought Taramar to meet Félix Gremore, Dan Moirom real identity, but older.
 
 //TODO Add images (moodboard, references, final concept)
 
 ### Jinrus Salbun:
 * **Description:**
 
-He is a man identical to Chad, but in his older version, one of the only things that they do not look alike is the color of his hair that is light brown. 
+He is identical to Chad, but looks older than him. The only trait they dont share is the color of his hair, which is light brown. 
 
 * **Concept:**
 
@@ -155,4 +154,4 @@ He is a man identical to Chad, but in his older version, one of the only things 
 
 //TODO Add images (moodboard, references, final concept)
 
-![Ica Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_character_03.png)
+![Gaedhbaal Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_character_03.png)
