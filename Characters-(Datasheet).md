@@ -125,32 +125,77 @@ He is identical to Chad, but looks older than him. The only trait they dont shar
 
 * **Concept:**
 
-
+Chad's father. He's the maintenance director of the bubble forest at Taramar.
 
 * **Appearances:**
+
+His first appearance is in Taramar, at the entrance of the bubble forest.
+
 * **Abilities:**
+
+Expert botanist.
+
 * **Items:**
+
+Security pass to access the bubble forest.
+
 * **Playability:**
+
+Not playable. He is needed to obtain information about the bubble forests and the location of Gremore.
 
 //TODO Add images (moodboard, references, final concept)
 
 ### Mierins Sprüd:
 * **Description:**
+
+
+
 * **Concept:**
+
+The newspaper's director of Witheller. He uses prosthetic arms  but currently he doesn't have them because they're being repaired at Taramar. He got the fire alarm at his office ducktaped so he could smoke.
+
 * **Appearances:**
+
+He appears at the newspaper's office (the tutorial level).
+
 * **Abilities:**
+
+The ability to not give a fuck about anything.
+
 * **Items:**
+
+A cigar, holographic newspapers and a fake trophy.
+
 * **Playability:**
+
+He's not a playable character. His purpose is to boss around Chad, making him retrieve objects for him and tell him about the work Chad must conduct on Taramar.
 
 //TODO Add images (moodboard, references, final concept)
 
 ### Gaedhbaal:
 * **Description:**
+
+A strange entity. They look like a fat brown cat, with an orange mane. Their four eyes are crimson red and has two horns coming out the mane on their head. 
+
 * **Concept:**
+
+A cat-like entity. They get bored easily so they interfere a lot in human affairs to have fun. Those who encounter them might recieve tips on how to proceed in whatever they're doing, but the outcome it's NEVER guaranteed, it could go well or it could go VERY wrong.
+
 * **Appearances:**
+
+At Taramar with Íca. Even though that they follow her, only Chad can see them.
+
 * **Abilities:**
+
+Omnipotence.
+
 * **Items:**
+
+Gaedhbaal doesn't hold any item, they don't have any material need.
+
 * **Playability:**
+
+Not a playable character. They give Chad tips and information about anything if they're in the mood to do so.
 
 //TODO Add images (moodboard, references, final concept)
 
