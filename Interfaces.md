@@ -1,5 +1,13 @@
 # **Interfaces**
 
+Table of content | 
+---------------- | 
+[Main Menu](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces#main-menu)
+[Options Menu](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces#options-menu)
+[Gameplay Screen](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces#gameplay-screen)
+[Dialog Screen](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces#dialog-screen)
+[Pause Screen](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces#pause-screen)
+
 ## **Main menu**
 
 Appears at the start of the game, after the logos.
