@@ -3,6 +3,12 @@
 Table of content | 
 ---------------- | 
 [Chad Cosay](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#chad-cosay)
+[Íca (Valisa Beltte)](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#%C3%8Dca-valisa-beltte)
+[Félix Gremore](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#f%C3%A9lix-gremore)
+[Dan Moirom](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#dan-moirom)
+[Jinrus Salbun](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#jinrus-salbun)
+[Mierins Sprüd](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#mierins-spr%C3%BCd)
+[Gaedhbaal](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#gaedhbaal)
 
 ## Chad Cosay:
 * **Description:** 
