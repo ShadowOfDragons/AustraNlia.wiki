@@ -158,7 +158,7 @@ Not playable. He is needed to obtain information about the bubble forests and th
 ## Mierins Sprüd:
 * **Description:**
 
-
+Moves by wheelchair and has two prosthetic arms.
 
 * **Concept:**
 
