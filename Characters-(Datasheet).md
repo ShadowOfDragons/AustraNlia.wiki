@@ -39,7 +39,7 @@ He is one of the two playable characters. The player will be able to switch betw
 
 //TODO Add images (moodboard, references, final concept)
 
-![Chad Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_character_01.png)
+![Chad Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_01.png)
 
 ## Íca (Valisa Beltte):
 * **Description:**
@@ -71,7 +71,7 @@ She is a playable character once the player have passed the tutorial. Since that
 //TODO Add images (moodboard, references, final concept)
 
 
-![Ica Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_character_02.png)
+![Ica Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_02.png)
 
 ## Félix Gremore:
 * **Description:**
@@ -209,4 +209,4 @@ Not a playable character. They give Chad tips and information about anything if 
 
 //TODO Add images (moodboard, references, final concept)
 
-![Gaedhbaal Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_character_03.png)
+![Gaedhbaal Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_03.png)
