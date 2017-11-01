@@ -17,31 +17,31 @@ Table of content |
 * **Title:** Action Wheel
 * **Type:** props
 
-![Action Wheel Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_props_01.png)
+![Action Wheel Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_props_01.png)
 
 ### UI_02
 * **Title:** Dialog Box
 * **Type:** props
 
-![Dialog Box Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_props_03.png)
+![Dialog Box Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_props_03.png)
 
 ### UI_03
 * **Title:** Inventory
 * **Type:** props
 
-![Inventory Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_props_04.png)
+![Inventory Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_props_04.png)
 
 ### UI_04
 * **Title:** Opened Tablet
 * **Type:** props
 
-![Opened Tablet Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_props_02.png)
+![Opened Tablet Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_props_02.png)
 
 ### UI_05
 * **Title:** Closed Tablet
 * **Type:** props
 
-![Closed Tablet Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/wiki_resources/concept_props_05.png)
+![Closed Tablet Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_props_05.png)
 
 //TO DO Add concept Art
 
