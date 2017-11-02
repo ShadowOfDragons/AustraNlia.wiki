@@ -39,9 +39,11 @@ Appears if used the "Options" button in the Main menu or the Pause menu.
 * Shaded background of the last screen
 * A box with all the title options and buttons inside
 * Change resolution buttons
-* Change language buttons
+* Change language dropdown
 * Change volume sliders
 * Change fullscreen toggle
+* Mute All toggle
+* Controls button
 * Accept & Cancel buttons
 * Options titles
 
@@ -50,10 +52,18 @@ Appears if used the "Options" button in the Main menu or the Pause menu.
 * Change language to English, Spanish or Catalan
 * Change volume from 0 to 10
 * Activate or deactivate fullscreen
+* Acces Controls menu
 * Accept changes and return to previous screen
 * Cancel changes and return to previous screen
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
+
+## Controls menu
+
+Appears when using "Controls" button on the Options Menu.
+
+### **Displays:**
+*
 
 ## **Gameplay Screen**
 
