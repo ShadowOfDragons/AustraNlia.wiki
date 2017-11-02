@@ -21,7 +21,6 @@ Appears at the start of the game, after the logos.
 * Exit to desktop button
 * Development team info
 * Characters striking a pose in the background
-* Menu music
 
 ### **Posible actions:**
 * Start a new game
