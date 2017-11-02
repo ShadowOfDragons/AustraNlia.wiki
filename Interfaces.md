@@ -63,7 +63,16 @@ Appears if used the "Options" button in the Main menu or the Pause menu.
 Appears when using "Controls" button on the Options Menu.
 
 ### **Displays:**
-*
+* Every action posible in the game and the assigned keys
+* Instruction on how to change assigned keys
+* Accept and cancel buttons
+
+### **Posible actions:**
+* Change assigned keys to all the actions in-game
+* Return to "Options menu" saving changes
+* Return to "Options menu" without saving changes
+
+//TODO Add images (mockups, placeholders, posible versions and final version)
 
 ## **Gameplay Screen**
 
