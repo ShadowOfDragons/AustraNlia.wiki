@@ -211,4 +211,4 @@ Not a playable character. They give Chad tips and information about anything if 
 
 ![Gaedhbaal Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_03.png)
 
-[Go back to the Top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#characters-datasheet)
+[Go back to the top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#characters-datasheet)
