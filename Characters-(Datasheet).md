@@ -131,11 +131,11 @@ Dan Moirom is not a playable character. His photography will lead Íca and Chad 
 ## Jinrus Salbun:
 * **Description:**
 
-He is identical to Chad, but looks older than him. The only trait they dont share is the color of his hair, which is light brown. 
+He is identical to Chad, but looks older than him. The only trait they dont share is the color of his hair, which is light brown. He wears bio-protection suit to enter the Bubble-Forest.
 
 * **Concept:**
 
-Chad's father. He's the maintenance director of the bubble forest at Taramar.
+Chad's father. He's the maintenance director of the Bubble-Forest at Taramar. He is severly guarded by the government due his family background, who were profesional hackers and thiefs. He wears grafts around his mouth to know what he's talking about all the time, and special gloves attached to his arms to register which electronic equipment he touches and when. He's a really calm and a bit paranoid man. He suspects of everything and doesn't trust anyone at first.
 
 * **Appearances:**
 
@@ -143,11 +143,11 @@ His first appearance is in Taramar, at the entrance of the bubble forest.
 
 * **Abilities:**
 
-Expert botanist.
+Expert botanist, plants speak to him about secrets.
 
 * **Items:**
 
-Security pass to access the bubble forest.
+Security pass to access the bubble forest, a bio-protection suit and an Omni-pad.
 
 * **Playability:**
 
@@ -158,11 +158,11 @@ Not playable. He is needed to obtain information about the bubble forests and th
 ## Mierins Sprüd:
 * **Description:**
 
-Moves by wheelchair and has two prosthetic arms.
+Sits on wheelchair and has two prosthetic arms. He has blond hair and moustache, wears blue shirt with stamped red tie, light green trousers, black boots with metallic details. He looks like forty years old. 
 
 * **Concept:**
 
-The newspaper's director of Witheller. He uses prosthetic arms  but currently he doesn't have them because they're being repaired at Taramar. He got the fire alarm at his office ducktaped so he could smoke.
+The newspaper's director of Witheller. He uses prosthetic arms  but currently he doesn't have them because they're being repaired at Taramar. He got the fire alarm at his office ducktaped so he could smoke all kind of cigarettes (non-electronic cigarettes are ilegal). He can't stand jokes about arms (he's fired several people because of this). He doesn't have any disability concerning his legs, but he still uses a wheelchair to recieve extra money from the government.
 
 * **Appearances:**
 
@@ -170,11 +170,11 @@ He appears at the newspaper's office (the tutorial level).
 
 * **Abilities:**
 
-The ability to not give a fuck about anything.
+The ability to not give a shit about anything.
 
 * **Items:**
 
-A cigar, holographic newspapers and a fake trophy.
+An old cigar(from his personal stash), holographic newspapers and a fake trophy.
 
 * **Playability:**
 
@@ -185,7 +185,7 @@ He's not a playable character. His purpose is to boss around Chad, making him re
 ## Gaedhbaal:
 * **Description:**
 
-A strange entity. They look like a fat brown cat, with an orange mane. Their four eyes are crimson red and has two horns coming out the mane on their head. 
+A strange entity. They look like a fat brown cat, with an orange mane. Their four eyes are crimson red and has two horns coming out the mane on their head. Their front legs are more human-like.
 
 * **Concept:**
 
@@ -197,7 +197,7 @@ At Taramar with Íca. Even though that they follow her, only Chad can see them.
 
 * **Abilities:**
 
-Omnipotence.
+Omnipotence, cat behaviour.
 
 * **Items:**
 
