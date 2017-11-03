@@ -19,10 +19,10 @@ All actions can be done using LMB and RMB on the scenario and UI provided.
 
 **Keyboard:**
 * Movement: W, A, S, D
-* Choose character interest: Q, E
+* Control cursor: Arrow Keys
 * Open wheel menu: F
 * Confirm: F, SPACEBAR, ENTER
-* Select choice: W, S
+* Select choice: W, S, Arrow Keys
 * Character change: SPACEBAR
 * Advance dialog: F, SPACEBAR, ENTER
 * Use item: 1, 2, 3, 4... (depends on slot)
