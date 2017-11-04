@@ -181,6 +181,7 @@ An old cigar(from his personal stash), holographic newspapers and a fake trophy.
 He's not a playable character. His purpose is to boss around Chad, making him retrieve objects for him and tell him about the work Chad must conduct on Taramar.
 
 //TODO Add images (moodboard, references, final concept)
+![Mierins Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_04.png)
 
 ## Gaedhbaal:
 * **Description:**
