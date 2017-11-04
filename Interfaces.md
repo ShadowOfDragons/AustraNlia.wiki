@@ -59,6 +59,8 @@ Appears if used the "Options" button in the Main menu or the Pause menu.
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
 
+![Options layout](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/layout_options_screen_01.png)
+
 ## Controls menu
 
 Appears when using "Controls" button on the Options Menu.
