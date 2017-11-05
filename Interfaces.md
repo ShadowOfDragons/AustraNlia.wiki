@@ -78,6 +78,7 @@ Appears when using "Controls" button on the Options Menu.
 //TODO Add images (mockups, placeholders, posible versions and final version)
 
 ![Mouse controls](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/layout_controls_screen_01.png)
+![Keyboard controls](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/layout_controls_screen_02.png)
 
 ## **Gameplay Screen**
 
