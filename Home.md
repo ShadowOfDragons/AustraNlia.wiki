@@ -7,3 +7,5 @@ It's in this new Australia, sorry, Austra N'lia, where our story takes place.
 Chad Cosay is a junior journalist sent to Taramar, the capital, where he has to investigate why the bubble-forest from Witheller, his home, have stopped receiving maintenance. Since his father is the maintenance director in Taramar, Chad is the right person for the job.
 
 But one thing is dreaming about getting the big news, and the other is getting out of Witheller.
+
+![Mockup gameplay](https://github.com/ShadowOfDragons/AustraNlia/blob/master/Mockups/mockup_gameplay_screen_01.png)
