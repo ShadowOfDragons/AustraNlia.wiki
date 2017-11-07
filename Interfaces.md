@@ -51,7 +51,7 @@ Appears if used the "Options" button in the Main menu or the Pause menu.
 * Options titles
 
 ### **Posible actions:**
-* Change resolution to 800 x 600, 1280 x 720 or 1920 x 1080
+* Change resolution to 1600 x 1200, 1280 x 720 or 1920 x 1080
 * Change language to English, Spanish or Catalan
 * Change volume from 0 to 10
 * Activate or deactivate fullscreen
