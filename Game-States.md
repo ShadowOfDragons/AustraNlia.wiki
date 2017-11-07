@@ -1,7 +1,7 @@
 ### Menu Navigation
 
-![Menu navigation](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/game_states_diagram.PNG)
+![Menu navigation](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/game_states_diagram.png)
 
 ### Gameplay Navigation
 
-![Gameplay navigation](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/gamplay_states_diagram.PNG)
+![Gameplay navigation](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/gameplay_states_diagram.png)
