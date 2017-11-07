@@ -1,5 +1,3 @@
-# Team Members
-
 ## Anna Plaza
 2D general artist, animator and writer.
 
