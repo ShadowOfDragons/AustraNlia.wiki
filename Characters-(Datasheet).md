@@ -1,5 +1,3 @@
-# Characters (Datasheet)
-
 Table of content | 
 ---------------- | 
 [Chad Cosay](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#chad-cosay)
