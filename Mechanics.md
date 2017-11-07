@@ -1,5 +1,3 @@
-# **Mechanics**
-
 ### **Basic:**
 * Movement: player can move across the scenario.
 * Interaction: player can inspect, interact and talk with elements in the scenario.
