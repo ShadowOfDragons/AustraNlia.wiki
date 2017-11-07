@@ -1,5 +1,3 @@
-# Script
-
 ### The newspaper's office:
 
 Write here the level script including:
