@@ -1,5 +1,3 @@
-# Music and Sounds
-
 ### Level name:
 * **Name:**
 * **Type:** Music/Sound
