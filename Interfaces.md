@@ -81,6 +81,23 @@ Appears when using "Controls" button on the Options Menu.
 ![Mouse controls](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/layout_controls_screen_01.png)
 ![Keyboard controls](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/layout_controls_screen_02.png)
 
+## **Credits Screen**
+
+Appears when using "Credits" button in the Main menu
+
+### **Displays:**
+* Team logo, information and contact
+* Roles in project
+* Members information and contact
+* Software used
+* Return button
+
+### **Possible actions**
+
+* Return to Main menu
+
+//TODO Add images (mockups, placeholders, posible versions and final version)
+
 ## **Gameplay Screen**
 
 Appears if used the "New game" or "Load game" buttons in the Main menu.
