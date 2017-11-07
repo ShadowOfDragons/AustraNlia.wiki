@@ -1,5 +1,3 @@
-# Achievements
-
 ### Achievement name:
 * **Description:**
 * **Level location:**
