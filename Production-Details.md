@@ -4,4 +4,4 @@
 
 **Budget:** None
 
-**Game Design Document version: v1.0
+**Game Design Document version:** v1.0
