@@ -1,5 +1,3 @@
-# **Introduction**
-
 ### **Overview:**
 * **Game title:** Austra N'lia
 * **Development team:** Totem Tree Games
