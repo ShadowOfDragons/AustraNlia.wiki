@@ -1,5 +1,3 @@
-# **Interfaces**
-
 Table of content | 
 ---------------- | 
 [Main Menu](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces#main-menu)
