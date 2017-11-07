@@ -1,5 +1,3 @@
-# Concept Art
-
 Table of content | 
 ---------------- | 
 [Characters](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#characters-concept-art)
