@@ -198,6 +198,4 @@ Gaedhbaal doesn't hold any item, they don't have any material need.
 
 Not a playable character. They give Chad tips and information about anything if they're in the mood to do so.
 
-//TODO Add images (moodboard, references, final concept)
-
 [Go back to the top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet))
