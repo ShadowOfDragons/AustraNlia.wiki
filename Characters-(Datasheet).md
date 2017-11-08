@@ -37,6 +37,7 @@ Chad owns a omni-Pad that shows him information about the items he has right now
 He is one of the two playable characters. The player will be able to switch between Chad and the other one, Íca. Each character has their own abilities that complements the other, so they open new ways to solve problems and get different information.
 
 ## Íca (Valisa Beltte):
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_02.png"><img alt="Íca Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_02.png" width=153 vspace=25/></a>
 * **Description:**
 
 Íca is the second playable character. She is a human woman with unknown age, but she looks about thirty years old. She is average height and has each eye of a different color, the right is green and the left blue. Her hair is light purple with a strange metallic decoration that sometimes glows in a bluish light. Her clothes are a bit uncommon, a dark blue jacket with a greenish shirt, in her arms she wears a white sleeves that are not attached to the other parts of her clothes. Her trousers are shorts and she wears a grayish hosiery with blue details. Her shoes are white and dark gray.
@@ -62,11 +63,6 @@ She has an omni-Pad, like Chad. It has no difference with the one that owns Chad
 * **Playability:**
 
 She is a playable character once the player have passed the tutorial. Since that moment, she can be switched with Chad to complement their abilities.
-
-//TODO Add images (moodboard, references, final concept)
-
-
-![Ica Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_02.png)
 
 ## Félix Gremore:
 * **Description:**
@@ -151,6 +147,7 @@ Not playable. He is needed to obtain information about the bubble forests and th
 //TODO Add images (moodboard, references, final concept)
 
 ## Mierins Sprüd:
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_04.png"><img alt="Mierins Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_04.png" width=306 vspace=50/></a>
 * **Description:**
 
 Sits on wheelchair and has two prosthetic arms. He has blond hair and moustache, wears blue shirt with stamped red tie, light green trousers, black boots with metallic details. He looks like forty years old. 
@@ -175,10 +172,8 @@ An old cigar(from his personal stash), holographic newspapers and a fake trophy.
 
 He's not a playable character. His purpose is to boss around Chad, making him retrieve objects for him and tell him about the work Chad must conduct on Taramar.
 
-//TODO Add images (moodboard, references, final concept)
-![Mierins Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_04.png)
-
 ## Gaedhbaal:
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_03.png"><img alt="Gaedhbaal Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_03.png" width=297 vspace=50/></a>
 * **Description:**
 
 A strange entity. They look like a fat brown cat, with an orange mane. Their four eyes are crimson red and has two horns coming out the mane on their head. Their front legs are more human-like.
@@ -204,7 +199,5 @@ Gaedhbaal doesn't hold any item, they don't have any material need.
 Not a playable character. They give Chad tips and information about anything if they're in the mood to do so.
 
 //TODO Add images (moodboard, references, final concept)
-
-![Gaedhbaal Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_03.png)
 
 [Go back to the top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#characters-datasheet)
