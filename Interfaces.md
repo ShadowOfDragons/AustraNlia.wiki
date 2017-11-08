@@ -167,4 +167,4 @@ Appears when ESC is pressed or the tablet icon is pressed with LMB.
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
 
-[Go back to the top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces#interfaces)
+[Go back to the top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces)
