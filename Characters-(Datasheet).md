@@ -9,7 +9,7 @@ Table of content |
 [Gaedhbaal](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#gaedhbaal)
 
 ## Chad Cosay:
-<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_01.png"><img alt="Chad Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_01.png" width=320 vspace=50/></a>
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_01.png"><img alt="Chad Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_01.png" width=153 vspace=50/></a>
 * **Description:** 
 
 Chad is one of the two playable characters in the game. He is a human man about twenty five years old, not very tall and with blue eyes. He has a goatee red as his hair, with a blue lock of hair that ends in a top knot. He wears a short brown jacket, a gray shirt, dark brown trousers with orange details, like almost everything in his clothing, his boots are light brown and the shoe itself is orange with a bit of gray.
