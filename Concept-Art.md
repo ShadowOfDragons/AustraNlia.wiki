@@ -45,4 +45,4 @@ Table of content |
 
 ## Props concept art
 
-[Go back to the top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#concept-art)
+[Go back to the top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art)
