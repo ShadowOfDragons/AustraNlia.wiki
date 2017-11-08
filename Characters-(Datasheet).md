@@ -18,7 +18,7 @@ Chad is one of the two playable characters in the game. He is a human man about 
 
 Chad hasn't left Witheller (his home town) in his entire life, he never had a reason to do so, at least until he found a job as a junior journalist. Jinrus Salbun, his father, knows something about the inminent disaster that threatens Witheller, and the newspaper where Chad works wants to have the exclusive. Chad is sent to Taramar, the most important city in Austra N'lia and where his father works, to obtain information.
 
-Chad doesn't have Jinrus lastname because his father didn't want the name "SalbunW related to his son. The reason of this is a story for another day.
+Chad doesn't have Jinrus lastname because his father didn't want the name "SalbunW" related to his son. The reason of this is a story for another day.
 
 * **Appearances:**
 
