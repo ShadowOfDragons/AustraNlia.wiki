@@ -9,6 +9,7 @@ Table of content |
 [Gaedhbaal](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#gaedhbaal)
 
 ## Chad Cosay:
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_01.png"><img alt="Chad Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_01.png" width=320 vspace=75/></a>
 * **Description:** 
 
 Chad is one of the two playable characters in the game. He is a human man about twenty five years old, not very tall and with blue eyes. He has a goatee red as his hair, with a blue lock of hair that ends in a top knot. He wears a short brown jacket, a gray shirt, dark brown trousers with orange details, like almost everything in his clothing, his boots are light brown and the shoe itself is orange with a bit of gray.
@@ -34,10 +35,6 @@ Chad owns a omni-Pad that shows him information about the items he has right now
 * **Playability:**
 
 He is one of the two playable characters. The player will be able to switch between Chad and the other one, Íca. Each character has their own abilities that complements the other, so they open new ways to solve problems and get different information.
-
-//TODO Add images (moodboard, references, final concept)
-
-![Chad Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_01.png)
 
 ## Íca (Valisa Beltte):
 * **Description:**
