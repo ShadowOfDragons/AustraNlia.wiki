@@ -200,4 +200,4 @@ Not a playable character. They give Chad tips and information about anything if 
 
 //TODO Add images (moodboard, references, final concept)
 
-[Go back to the top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#characters-datasheet)
+[Go back to the top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet))
