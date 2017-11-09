@@ -2,7 +2,9 @@
 * **Level type:** tutorial
 * **Description:** 
 
-Small room with futuristic furnishment. In the background wall will be the entrance and next to it a hanger with a jacket. Forward wall there is a windows showing a landscape hologram and a virtual clock over some holographic photographs at the right. On the ceiling there is a lamp hangging over the newspaper's director and a duck taped fire alarm. On the floor there are a couple of carpets. The newspaper's boss table has a hologram newspaper and a box on the table. The boss sits at the left side of the table on his wheelchair and at the right side of the table there's a weird chair (Woody Allen easter egg). In the front there is a drawer with a fake trophy at the top.
+Small room with futuristic furnishment. In the background wall will be the entrance. Forward wall there is a windows showing a landscape hologram and a virtual clock over some holographic photographs at the right. On the ceiling there is a lamp hangging over the newspaper's director and a duck taped fire alarm. On the floor there are a couple of carpets. The newspaper's boss table has a hologram newspaper and a box on the table. The boss sits at the left side of the table on his chair. In the front there is a drawer with a trophy at the top.
+
+Al lado del jefe se encuentra su fiel mascota, su pepino de mar llamado Daniel. A la derecha se encuentra un sofá rojizo con cojines azules, a su lado hay un perchero con la chaqueta del propio jefe colgada. En la pared de ese mismo lado se encuentra un holograma con información de su jefe sobre antiguos empleados y teorias conspiratorias, debajo hay una mesa con algunos libros antiguos y un compartimento secreto. El suelo está decorado con unas alfombras blancas y amarillas triangulares. 
 
 * **Characters:** 
 
