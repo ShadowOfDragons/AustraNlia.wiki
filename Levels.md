@@ -16,12 +16,13 @@ El puzzle tutorial tiene como objetivo entregar y encenderle un puro a tu nuevo 
 
 En este segundo puzzle el jugador tendrá que ingeniárselas para poder conseguir una llave que abre el armario de su jefe donde se encuentra un Omni-Pad con toda la información necesaria para seguir con su misión. El problema que se plantea aquí es que Mierins perdió las llaves de ese armario, pero cree que las perdió dándole de comer a su pepino de mar, así que el jugador tendrá que seguir buscando un modo de encontrar la llave. Llegados a un punto concreto del puzzle, se podrá resolver de dos modos, uno más discreto que el otro, y esto causará una reacción más o menos negativa en el jefe.
 
-* **Progress:** (QUE HA DESBLOQUEADO EL JUGADOR PARA AVANZAR EN EL JUEGO Y QUE HACE PARA AVANZAR)
+* **Progress:**
 
-El jugador desbloqueará las acciones básicas para avanzar en el juego, como "andar", "inspeccionar", "interactuar", "hablar" y "mezclar objetos". Una vez utilice estas acciones para completar los puzzles, entonces podrá avanzar al siguiente puzzle o escenario.
+El jugador desbloqueará las acciones básicas para avanzar en el juego, como "andar", "inspeccionar", "interactuar", "hablar" y "mezclar objetos". Una vez utilice estas acciones para completar los puzzles del tutorial, que están preparados para que el jugador se familiarice con las acciones ya mencionadas, podrá seguir avanzando en el mismo escenario hacia el siguiente puzzle, o en caso de que ya haya completado los puzzles que hay en un escenario, se le dejaría avanzar al siguiente, haciendo que pueda continuar con la historia.
 
 * **Items:**
 
+Los objetos que se encuentran 
 
 * **Music & Sound Effects:**
 
