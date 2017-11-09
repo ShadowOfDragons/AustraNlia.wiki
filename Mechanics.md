@@ -27,3 +27,12 @@ All actions can be done using LMB and RMB on the scenario and UI provided.
 * Outline interactable: TAB
 * Pause menu: ESC
 
+### **Types of fun:**
+
+* Discovery: enjoyment of finding out new places and stories in the world.
+* Narrative: enjoyment iof the lore and character interactions.
+* Fantasy: enjoyment of the world build around the player.
+
+### **Types of player:**
+
+Our games is primarily focused for "Explorer" type of players. It provides a fully fleshed world with unforgettable characters. Players will enjoy their time while they discover this world interacting with the environment, talking with characters and finding out interesting secrets.
