@@ -1,5 +1,8 @@
 ### **The newspaper's office:**
-* **Level type:** tutorial
+* **Level type:** 
+
+Tutorial
+
 * **Description:** 
 
 Small room with futuristic furnishment. In the background wall will be the entrance. Forward wall there is a windows showing a landscape hologram and a virtual clock over some holographic photographs at the right. On the ceiling there is a lamp hangging over the newspaper's director and a duck taped fire alarm. On the floor there are a couple of carpets. The newspaper's boss table has a hologram newspaper and a box on the table. The boss sits at the left side of the table on his chair. In the front there is a drawer with a trophy at the top.
