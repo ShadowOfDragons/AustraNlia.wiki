@@ -1,9 +1,11 @@
 ### **The newspaper's office:**
 * **Level type:** tutorial
-* **Description:** Small room with futuristic furnishment. In the background wall will be the entrance and next to it a hanger with a jacket. Forward wall there is a windows showing a landscape hologram and a virtual clock over some holographic photographs at the right. On the ceiling there is a lamp hangging over the newspaper's director and a duck taped fire alarm. On the floor there are a couple of carpets. The newspaper's boss table has a hologram newspaper and a box on the table. The boss sits at the left side of the table on his wheelchair and at the right side of the table there's a weird chair (Woody Allen easter egg). In the front there is a drawer with a fake trophy at the top.
+* **Description:** 
+Small room with futuristic furnishment. In the background wall will be the entrance and next to it a hanger with a jacket. Forward wall there is a windows showing a landscape hologram and a virtual clock over some holographic photographs at the right. On the ceiling there is a lamp hangging over the newspaper's director and a duck taped fire alarm. On the floor there are a couple of carpets. The newspaper's boss table has a hologram newspaper and a box on the table. The boss sits at the left side of the table on his wheelchair and at the right side of the table there's a weird chair (Woody Allen easter egg). In the front there is a drawer with a fake trophy at the top.
 
 * **Characters:** Chad Cosay, Mierins Sprüd
-* **Objectives:** En este escenario el puzzle principal es un tutorial para enseñar al jugador las acciones básicas que puede realizar para resolver los puzzles que irán apareciendo a lo largo de la historia. 
+* **Objectives:** 
+En este escenario el puzzle principal es un tutorial para enseñar al jugador las acciones básicas que puede realizar para resolver los puzzles que irán apareciendo a lo largo de la historia. 
 
 El puzzle tutorial tiene como objetivo entregar y encenderle un puro a tu nuevo jefe, Mierins Sprüd, el cual tiene información importante que darte pero dice que prefiere contártela fumando, que estará más cómodo. La cosa es que tiene que hacerlo el jugador porque su nuevo jefe no tiene brazos y necesita de su colaboración para fumar. Una vez esto esté hecho, el jefe procederá a compartir la información con el jugador, pero habrá otro problema, que dará paso al siguiente puzzle donde se dejará al jugador más libre para que asimile los controles del juego.
 
