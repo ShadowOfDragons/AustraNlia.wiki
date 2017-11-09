@@ -1,4 +1,4 @@
-[**Home**](https://github.com/ShadowOfDragons/AustraNlia/wiki)
+[Home](https://github.com/ShadowOfDragons/AustraNlia/wiki)
 
 [Introduction](https://github.com/ShadowOfDragons/TTGproject/wiki/Introduction)
 
