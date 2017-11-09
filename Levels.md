@@ -22,7 +22,7 @@ El jugador desbloqueará las acciones básicas para avanzar en el juego, como "a
 
 * **Items:**
 
-Los objetos que se encuentran 
+Los objetos con los que el jugador podrá interactuar de modo que serán necesarios para seguir avanzando al siguiente scenario de la historia són: "Puro antiguo", "Mechero", "Botella de whiskey", "llave" y "pamfletos sobre cuidados necesarios para tener un pepino de mar sano y feliz".
 
 * **Music & Sound Effects:**
 
