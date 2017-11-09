@@ -11,7 +11,7 @@ Al lado del jefe se encuentra su fiel mascota, su pepino de mar llamado Daniel. 
 
 * **Characters:** 
 
-Chad Cosay, Mierins Sprüd
+Chad Cosay (main character), Mierins Sprüd (npc)
 
 * **Objectives:** 
 
