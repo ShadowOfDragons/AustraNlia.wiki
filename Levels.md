@@ -36,4 +36,6 @@ The items the player can add to their inventory are: an old cigarette, a lighter
 
 * **Music & Sound Effects:**
 
+
+
 //TODO Add images (mockups, placeholders, posible versions and final version)
