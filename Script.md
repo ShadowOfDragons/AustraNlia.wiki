@@ -6,7 +6,7 @@ MIERINS: -"Who goes there?"
 
 Write the level script including:
 * Headers: Location, time, scene
-* Names: CHaracter talking
-* Dialogs: BLAHBALBHABA
-* Actions: *throw bottle*
-* Transitions *fundido a negro*
+* Names: Caracter talking
+* Dialogs: -"BLAHBALBHABA"
+* Actions: throw bottle
+* Transitions: LIGHTS OUT
