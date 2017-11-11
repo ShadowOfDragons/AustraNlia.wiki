@@ -8,3 +8,9 @@
 * **Key of locked cabin:** The key of the locked cabin in Mierins' office.
 
 **Interactable:**
+* **Carpets:** CHAD: -"It wouldn't hurt to wash them every now and then."
+* **Conspiracy panel:** CHAD: -"Full of nonsense. Just add that the moon landing was fake while you're at it."-
+* **Dead Forked Seever:** MIERINS: -"I don't know how to take care of plants. Why do you think I have a fake bonsai?"
+* **Sea cucumber:** MIERINS: -"It's name is Daniel."
+* **Trophy:** 
+* **Old book:** CHAD: -"Weird symbols on an old book cover? Not mysterious at all."
