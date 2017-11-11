@@ -15,4 +15,4 @@
 * **Trophy:**  MIERINS: -"Such a nice paperweight."
 * **Old book:** CHAD: -"Weird symbols on an old book cover? Not mysterious at all."
 * **Painting above MIERINS:** MIERINS: -"It's called *There's a bit of pink in the green* because that's what the artist screamed when throwing the painting through the window. Some say it's incomplete because some parts lack color, but there are rumours that say it was going to be called something about *The color out of space*"
-* **Painting above the whiskey cabin:** CHAD: -"Made by... Nathan Greenhill? Pfff, probably not known even in his home."
+* **Painting above the whiskey cabin:** CHAD: -"Made by... Nathan Greenhill? Pfff, probably not known even in his own home."
