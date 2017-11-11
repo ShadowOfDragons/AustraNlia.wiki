@@ -12,5 +12,5 @@
 * **Conspiracy panel:** CHAD: -"Full of nonsense. Just add that the moon landing was fake while you're at it."-
 * **Dead Forked Seever:** MIERINS: -"I don't know how to take care of plants. Why do you think I have a fake bonsai?"
 * **Sea cucumber:** MIERINS: -"It's name is Daniel."
-* **Trophy:** 
+* **Trophy:**  MIERINS: -"Such a nice paperweight."
 * **Old book:** CHAD: -"Weird symbols on an old book cover? Not mysterious at all."
