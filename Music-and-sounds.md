@@ -1,9 +1,3 @@
-## Level name:
-* **Name:**
-* **Type:** Music/Sound
-* **Description:**
-* **Reference:** M_01 (background music), S_01 (sound effect)
-
 ## Main Menu:
 
 * **Name:** m_01_menu_theme.wav
