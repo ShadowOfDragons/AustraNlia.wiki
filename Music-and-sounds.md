@@ -1,3 +1,8 @@
+Table of contents |
+----------------- |
+[Main Menu](https://github.com/ShadowOfDragons/AustraNlia/wiki/Music-and-sounds#main-menu)
+[The newspaper's office](https://github.com/ShadowOfDragons/AustraNlia/wiki/Music-and-sounds#the-newspapers-office)
+
 ## Main Menu:
 
 * **Name:** m_01_menu_theme.wav
