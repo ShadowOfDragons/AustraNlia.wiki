@@ -15,14 +15,14 @@
 
 * **Name:** s_button.wav
 * **Type:** Sound
-* **Description:** A simple button click. Sounds like when interacting with mobile apps.
+* **Description:** Button click. Sounds like when interacting with mobile apps.
 * **Reference:** S_01
 
 ***
 
 * **Name:** s_start_game.wav
 * **Type:** Sound
-* **Description:** Sound of starting a new game or loading last save.
+* **Description:** Starting a new game or loading last save.
 * **Reference:** S_02
 
 ## The newspaper's office:
@@ -35,26 +35,40 @@
 
 * **Name:** s_crystal_shards.wav
 * **Type:** Sound
-* **Description:** Sound of crystals being stept on.
+* **Description:** Crystals being stept on.
 * **Reference:** S_03
 
 ***
 
 * **Name:** s_footsteps_linoleum_floor.wav
 * **Type:** Sound
-* **Description:** Sound of footsteps while walking on a linoleum floor.
+* **Description:** Footsteps while walking on a linoleum floor.
 * **Reference:** S_04
 
 ***
 
 * **Name:** s_book_rub.wav
 * **Type:** Sound
-* **Description:** Sound of a book being moved out of it's spot.
+* **Description:** Book being moved out of it's spot.
 * **Reference:** S_05
 
 ***
 
 * **Name:** s_lock_open.wav
 * **Type:** Sound
-* **Description:** Sound of a lock being opened.
+* **Description:** Lock being opened.
 * **Reference:** S_06
+
+***
+
+* **Name:** s_water_bubbles.wav
+* **Type:** Sound
+* **Description:** Water bubbles.
+* **Reference:** S_07
+
+***
+
+* **Name:** s_pillow.wav
+* **Type:** Sound
+* **Description:** Pillow being squashed.
+* **Reference:** S_08
