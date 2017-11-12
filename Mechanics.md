@@ -11,21 +11,17 @@
 2D Orthographic camera which follows the player around the scene. The camera doesn’t show the outside of the background scenario and adapts to all resolution. 
 
 ### **Controls:**
-**Mouse:**
 
-All actions can be done using LMB and RMB on the scenario and UI provided.
-
-**Keyboard:**
-* Movement: W, A, S, D
-* Control cursor: Arrow Keys
-* Open wheel menu: F
-* Confirm: F, SPACEBAR, ENTER
-* Select choice: W, S, Arrow Keys
-* Character change: SPACEBAR
-* Advance dialog: F, SPACEBAR, ENTER
-* Use item: 1, 2, 3, 4... (depends on slot)
-* Outline interactable: TAB
-* Pause menu: ESC
+Action | Mouse Input | Keyboard Input |
+------ | ----------- | -------------- |
+Movement | LMB (on floor) | W, A, S, D |
+Cursor control | Motion detection | Arrow keys |
+Open action menu / Confirm | LMB (on selection) | F |
+Close action menu / Cancel | RMB | Ctrl |
+Character change | LMB (on character icon) | Shift |
+Use item | LMB (on item) | 1, 2, 3, 4, 5 |
+Outline interactable | LMB (on Íca) | SPACEBAR |
+Pause menu | LMB (on menu icon) | Esc |
 
 ### **Types of fun:**
 
