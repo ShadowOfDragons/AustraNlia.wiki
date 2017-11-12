@@ -12,22 +12,16 @@ Table of content |
 
 Appears at the start of the game, after the logos.
 
-### **Displays:**
-* Game title
-* New game button
-* Load game button
-* Options menu button
-* Credits button
-* Exit to desktop button
-* Development team info
-* Characters striking a pose in the background
-
-### **Posible actions:**
-* Start a new game
-* Load a saved game
-* Access "Options" menu
-* Display credits
-* Close game and return to desktop
+Displays | Action |
+-------- | ------ |
+Game title | - |
+New game button | Start a new game |
+Load game button | Load a saved game |
+Options menu button | Access "Options" menu |
+Credits button | Access "Credits" screen |
+Exit to desktop button | Close game and return to desktop |
+Development team info | - |
+Characters striking a pose in the background | - |
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
 ![Menu mockup](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/mockup_title_screen_01.png)
@@ -36,26 +30,17 @@ Appears at the start of the game, after the logos.
 
 Appears if used the "Options" button in the Main menu or the Pause menu.
 
-### **Displays:**
-* Shaded background of the last screen
-* A box with all the title options and buttons inside
-* Change resolution buttons
-* Change language dropdown
-* Change volume sliders
-* Change fullscreen toggle
-* Mute All toggle
-* Controls button
-* Accept & Cancel buttons
-* Options titles
-
-### **Posible actions:**
-* Change resolution to 1600 x 1200, 1280 x 720 or 1920 x 1080
-* Change language to English, Spanish or Catalan
-* Change volume from 0 to 10
-* Activate or deactivate fullscreen
-* Acces Controls menu
-* Accept changes and return to previous screen
-* Cancel changes and return to previous screen
+Displays | Action |
+-------- | ------ |
+Resolution buttons | Change resolution to 1600 x 1200, 1280 x 720 or 1920 x 1080 |
+Language dropdown | Change language to English, Spanish or Catalan |
+Volume sliders | Change volume from 0 to 10 |
+Fullscreen toggle | Activate or deactivate fullscreen |
+Mute all toggle | Silence al audio |
+Controls button | Acces "Controls" menu |
+Accept button | Accept changes and return to previous screen |
+Cancel button | Cancel changes and return to previous screen |
+Options title | - |
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
 
@@ -65,15 +50,15 @@ Appears if used the "Options" button in the Main menu or the Pause menu.
 
 Appears when using "Controls" button on the Options Menu.
 
-### **Displays:**
-* Every action posible in the game and the assigned keys
-* Instruction on how to change assigned keys
-* Accept and cancel buttons
-
-### **Posible actions:**
-* Change assigned keys to all the actions in-game
-* Return to "Options menu" saving changes
-* Return to "Options menu" without saving changes
+Displays | Action |
+-------- | ------ |
+Action and it's assigned key | Change assigned key |
+Mouse button | Access mouse options tab |
+Keyboard button | Access keyboard options tab |
+Accept button | Accept changes and return to previous screen |
+Cancel button | Cancel changes and return to previous screen |
+Sensibility slider (only mouse tab) | Change cursor speed |
+Invert left and right toggle (only mouse tab) | Inverts mouse buttons |
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
 
@@ -84,16 +69,13 @@ Appears when using "Controls" button on the Options Menu.
 
 Appears when using "Credits" button in the Main menu
 
-### **Displays:**
-* Team logo, information and contact
-* Roles in project
-* Members information and contact
-* Software used
-* Return button
-
-### **Possible actions**
-
-* Return to Main menu
+Displays | Action |
+-------- | ------ |
+Team logo, information and contact | - |
+Members information and contact | - |
+Roles in project | - |
+Software used | - |
+Return button | Returns to Main menu screen |
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
 
