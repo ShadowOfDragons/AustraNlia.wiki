@@ -33,7 +33,7 @@
 
 ***
 
-* **Name:** s__03_crystal_shards.wav
+* **Name:** s_03_crystal_shards.wav
 * **Type:** Sound
 * **Description:** Crystals being stept on.
 * **Reference:** S_03
