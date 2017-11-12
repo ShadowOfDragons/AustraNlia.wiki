@@ -83,27 +83,14 @@ Return button | Returns to Main menu screen |
 
 Appears if used the "New game" or "Load game" buttons in the Main menu.
 
-### **Displays:**
-* Current area background scenario
-* Characters
-* Inventory bar
-* Menu icon (tablet)
-* Character change icon
-
-If RMB is pressed: Open wheel action menu
-
-If TAB is pressed: Outline interactable objects
-
-### **Posible actions:**
-* Walk around the scenario
-* Open action wheel menu
-* Talk with characters
-* Investigate scenario
-* Interact with scenario
-* Add and use items in inventory
-* Change character
-* Open pause menu
-* Open dialog screen
+Displays | Action |
+-------- | ------ |
+Level background | Interact with scenario |
+Characters | Talk, use special abilities |
+Inventory bar | Use items |
+Character change icon | Change character|
+Menu icon | Open pause menu |
+Action wheel (only interacting with scenario) | Inspect, interact, talk |
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
 
@@ -111,16 +98,12 @@ If TAB is pressed: Outline interactable objects
 
 Appears when using the "Talk" action from the wheel action menu with a character.
 
-### **Displays:**
-* Shaded background of gameplay screen
-* Characters' images
-* Characters' names
-* Characters ' dialogs
-* Choices
-
-### **Posible actions:**
-* Advance text
-* Select choices
+Displays | Action |
+-------- | ------ |
+Character portrait | - |
+Character name | - |
+Dialog | Advance text |
+Choices | Select between given options |
 
 If the conversation is over, returns to Gameplay screen.
 
@@ -129,6 +112,9 @@ If the conversation is over, returns to Gameplay screen.
 ## **Pause screen**
 
 Appears when ESC is pressed or the tablet icon is pressed with LMB.
+
+Displays | Action |
+-------- | ------ |
 
 ### **Displays:**
 * Current objective
