@@ -6,7 +6,7 @@
 
 ## Main Menu:
 
-* **Name:** Welcome to Austra N'lia (m_01_menu_theme.wav)
+* **Name:** m_01_menu_theme.wav
 * **Type:** Music
 * **Description:** First score the player will hear in-game. Mixes traditional Australian instruments like the Didgeridoo with modern instruments like drums and synthesizer. The rhythm tries to capture the feeling of Australia blending it with a futuristic thematic, while also trying to denote the peculiar humor of the game.
 * **Reference:** M_01
@@ -26,7 +26,7 @@
 * **Reference:** S_02
 
 ## The newspaper's office:
-* **Name:** My boss is weird but the pay is good (m_02_level_01_theme.wav)
+* **Name:** m_02_level_01_theme.wav
 * **Type:** Music
 * **Description:** Combination of deep tunes with a half-slow notes from some modern string instruments. Representing the relaxing task of resolving puzzles in a non-risk enviroment.
 * **Reference:** M_02
