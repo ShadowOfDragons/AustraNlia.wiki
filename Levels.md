@@ -36,6 +36,16 @@ The items the player can add to their inventory are: an old cigarette, a lighter
 
 * **Music & Sound Effects:**
 
+Type | Reference | Name |
+---- | --------- | ---- |
+Music | M_02 | m_02_level_01_theme.wav |
+Sound | S_03 | s_03_crystal_shards.wav |
+Sound | S_04 | s_04_footsteps_linoleum_floor.wav |
+Sound | S_05 | s_05_book_rub.wav |
+Sound | S_06 | s_06_lock_open.wav |
+Sound | S_07 | s_07_water_bubbles.wav |
+Sound | S_08 | s_08_pillow.wav |
+
 
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
