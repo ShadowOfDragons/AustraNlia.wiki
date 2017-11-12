@@ -115,23 +115,18 @@ Appears when ESC is pressed or the tablet icon is pressed with LMB.
 
 Displays | Action |
 -------- | ------ |
-
-### **Displays:**
-* Current objective
-* Clues
-* Characters' thoughts
-* Resume game button
-* Save game button
-* Load game button
-* Options button
-* Exit to menu button
-
-### **Posible actions:**
-* Unpause
-* Save game
-* Load game
-* Access "Options" menu
-* Go back to Main menu
+Journal tab | Access journal information |
+Glossary tab |  Access character information |
+Options tab | Access pause menu options |
+Resume game button | Closes pause menu and returns to gameplay screen |
+Current objective (only journal tab) | - |
+Clues (only journal tab) | - |
+Character's thoughts (only journal tab) | - |
+Character's information (only glossary tab) | - |
+Character's relationships (only glossary tab) | - |
+Save game button (only options tab) | Saves current progress |
+Options button (only options tab) | Access "Options" menu screen |
+Exit to main menu (only options tab) | Exits to "Main menu" screen |
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
 
