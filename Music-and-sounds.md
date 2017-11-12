@@ -54,7 +54,7 @@
 
 ***
 
-* **Name:** s_footsteps_linoleum_floor.wav
+* **Name:** s_lock_open.wav
 * **Type:** Sound
-* **Description:** Sound of footsteps while walking on a linoleum floor.
+* **Description:** Sound of a lock being opened.
 * **Reference:** S_06
