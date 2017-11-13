@@ -27,7 +27,7 @@ Table of contents |
 ## The newspaper's office:
 * **Name:** m_02_level_01_theme.wav
 * **Type:** Music
-* **Description:** Combination of deep tunes with a half-slow notes from some modern string instruments. Representing the relaxing task of resolving puzzles in a non-risk enviroment.
+* **Description:** Combination of deep tunes with a half-slow notes from some modern string instruments. Representing the relaxing task of resolving puzzles in a non-risk environment.
 * **Reference:** M_02
 
 ***
