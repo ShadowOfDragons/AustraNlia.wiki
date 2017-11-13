@@ -7,6 +7,31 @@ Table of content |
 
 ## Characters concept art
 
+### Character_01
+* **Title:** Chad Cosay
+* **Type:** characters
+
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_01.png"><img alt="Chad Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_01.png" /></a>
+
+### Character_02
+* **Title:** Íca (Valisa Beltte)
+* **Type:** characters
+
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_02.png"><img alt="Chad Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_02.png" /></a>
+
+### Character_03
+* **Title:** Gaedhbaal
+* **Type:** characters
+
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_03.png"><img alt="Chad Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_03.png" /></a>
+
+### Character_04
+* **Title:** Mierins Sprüd
+* **Type:** characters
+
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_04.png"><img alt="Chad Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_04.png" /></a>
+
+
 ## Enviroments concept art
 
 ### Environment_02
