@@ -2,23 +2,50 @@
 
 CHAD (25), walks inside the office, stepping on broken glass.
 
-MIERINS: -"Who goes there?"
+MIERINS: -"I hope you are who I think you are, or else, get out."
 
 [CHAD options:]
 
-1. (polite) -"It's me Mr.Sprüd, Chad. You called for me?"
-2. (normal) -"
-3. (rude) -"Here comes the awesome Chad! Ready to give you hand and slap your problems away!"
+1. (polite) -"It's me Mr.Sprüd, Chad Cosay. You called me."
+2. (neutral) -"Chad."
+3. (rude) -"It's me, myself, and I."
+
+//Here comes the awesome Chad! Ready to give you hand and slap your problems away!
 
 [MIERINS answers:]
 
-1. (normal) -"
-2. (normal) -"Took you long enough."
-3. (pissed off) -"Watch your manners boy."
+1. (a little bit polite) -"Come in and don't make me wait more."
+2. (neutral) -"Took you long enough, my time is worth your weight in gold."
+3. (pissed off) -"Are you kidding me, you little shit?"
 
 MIERINS: -"Anyway, come closer if you want to earn your paycheck."
 
 CHAD moves near MIERINS.
+
+MIERINS: -"Since you have taken too long, I need to be comfortable first. Bring me a cigarette, they are over the table with books."
+
+CHAD gets the cigarette and gives it to MIERINS.
+
+MIERINS: -"Do you think this is going to light itself? Get the lighter!"
+
+CHAD gets the lighter and lights the cigarette for MIERINS.
+
+MIERINS: -"Nice, it seems you aren't as useless as you look."
+
+[CHAD options:]
+1. (polite) -"I am full of surprises."
+2. (neutral) -"..."
+3. (rude) -"At least I have a pair of arms."
+
+[MIERINS answers:]
+
+1. NO ANSWER
+2. NO ANSWER
+3. (pissed off) -"..."
+
+ENTER DIALOG SCREEN
+
+
 
 Write the level script including:
 * Headers: ### X. INT. SCENARIO, LOCATION - TIME
