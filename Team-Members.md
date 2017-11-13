@@ -7,7 +7,7 @@
 
 ## Laura Cobo
 
-Enviroment artist, animator and UI programmer.
+Environment artist, animator and UI programmer.
 
 **Contact:**
 * **E-mail:** lcoboruiz@gmail.com
