@@ -9,35 +9,40 @@ Table of content |
 
 ## Enviroments concept art
 
+### Environment_02
+* **Title:** Bubble forest
+* **Type:** environment
+
+![Action Wheel Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_environment_02.png)
+
 ## Interfaces concept art
 
 ### UI_01
 * **Title:** Action Wheel
-* **Type:** props
-
+* **Type:** UI 
 ![Action Wheel Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_01.png)
 
 ### UI_02
 * **Title:** Dialog Box
-* **Type:** props
+* **Type:** UI
 
 ![Dialog Box Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_03.png)
 
 ### UI_03
 * **Title:** Inventory
-* **Type:** props
+* **Type:** UI
 
 ![Inventory Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_04.png)
 
 ### UI_04
 * **Title:** Opened Tablet
-* **Type:** props
+* **Type:** UI
 
 ![Opened Tablet Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_02.png)
 
 ### UI_05
 * **Title:** Closed Tablet
-* **Type:** props
+* **Type:** UI
 
 ![Closed Tablet Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_05.png)
 
