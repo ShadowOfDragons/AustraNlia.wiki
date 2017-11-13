@@ -1,4 +1,4 @@
-### 1. INT. MIERINS' OFFICE, NEWSPAPER'S OFFICE - DAY
+## 1. INT. MIERINS' OFFICE, NEWSPAPER'S OFFICE - DAY
 
 **CHAD** (25), walks inside the office, stepping on broken glass.
 
