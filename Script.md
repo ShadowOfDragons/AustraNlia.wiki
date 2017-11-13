@@ -43,9 +43,13 @@
 2. *NO ANSWER*
 3. *(pissed off)* -"..."
 
+***
+
 ENTER DIALOG SCREEN
 
+**MIERINS**: -"Well, well, well. Now I am willing to explain your job. You've heard of the Bubble Forests? Yeah those domes that clean the air and protect the forests from that damn invasive plant. As you should know, your father is the Maintenance Director of the capital, and that is the one and only reason you are here."
 
+//Although your father doesn't look the type of guy would spend his time with his family
 
 Write the level script including:
 * Headers: ### X. INT. SCENARIO, LOCATION - TIME
