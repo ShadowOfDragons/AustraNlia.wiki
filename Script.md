@@ -1,47 +1,47 @@
 ### 1. INT. MIERINS' OFFICE, NEWSPAPER'S OFFICE - DAY
 
-CHAD (25), walks inside the office, stepping on broken glass.
+**CHAD** (25), walks inside the office, stepping on broken glass.
 
-MIERINS: -"I hope you are who I think you are, or else, get out."
+**MIERINS**: -"I hope you are who I think you are, or else, get out."
 
 [CHAD options:]
 
-1. (polite) -"It's me Mr.Sprüd, Chad Cosay. You called me."
-2. (neutral) -"Chad."
-3. (rude) -"It's me, myself, and I."
+1. *(polite)* -"It's me Mr.Sprüd, Chad Cosay. You called me."
+2. *(neutral)* -"Chad."
+3. *(rude)* -"It's me, myself, and I."
 
 //Here comes the awesome Chad! Ready to give you hand and slap your problems away!
 
 [MIERINS answers:]
 
-1. (a little bit polite) -"Come in and don't make me wait more."
-2. (neutral) -"Took you long enough, my time is worth your weight in gold."
-3. (pissed off) -"Are you kidding me, you little shit?"
+1. *(a little bit polite)* -"Come in and don't make me wait more."
+2. *(neutral)* -"Took you long enough, my time is worth your weight in gold."
+3. *(pissed off)* -"Are you kidding me, you little shit?"
 
-MIERINS: -"Anyway, come closer if you want to earn your paycheck."
+**MIERINS**: -"Anyway, come closer if you want to earn your paycheck."
 
-CHAD moves near MIERINS.
+**CHAD** moves near **MIERINS**.
 
-MIERINS: -"Since you have taken too long, I need to be comfortable first. Bring me a cigarette, they are over the table with books."
+**MIERINS**: -"Since you have taken too long, I need to be comfortable first. Bring me a cigarette, they are over the table with books."
 
-CHAD gets the cigarette and gives it to MIERINS.
+**CHAD** gets the cigarette and gives it to **MIERINS**.
 
-MIERINS: -"Do you think this is going to light itself? Get the lighter!"
+**MIERINS**: -"Do you think this is going to light itself? Get the lighter!"
 
-CHAD gets the lighter and lights the cigarette for MIERINS.
+**CHAD** gets the lighter and lights the cigarette for **MIERINS**.
 
-MIERINS: -"Nice, it seems you aren't as useless as you look."
+**MIERINS**: -"Nice, it seems you aren't as useless as you look."
 
 [CHAD options:]
-1. (polite) -"I am full of surprises."
-2. (neutral) -"..."
-3. (rude) -"At least I have a pair of arms."
+1. *(polite)* -"I am full of surprises."
+2. *(neutral)* -"..."
+3. *(rude)* -"At least I have a pair of arms."
 
 [MIERINS answers:]
 
-1. NO ANSWER
-2. NO ANSWER
-3. (pissed off) -"..."
+1. *NO ANSWER*
+2. *NO ANSWER*
+3. *(pissed off)* -"..."
 
 ENTER DIALOG SCREEN
 
