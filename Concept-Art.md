@@ -17,28 +17,34 @@ Table of content |
 * **Title:** Íca (Valisa Beltte)
 * **Type:** characters
 
-<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_02.png"><img alt="Chad Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_02.png" /></a>
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_02.png"><img alt="Ica Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_02.png" /></a>
 
 ### Character_03
 * **Title:** Gaedhbaal
 * **Type:** characters
 
-<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_03.png"><img alt="Chad Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_03.png" /></a>
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_03.png"><img alt="Gaedhbaal" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_03.png" /></a>
 
 ### Character_04
 * **Title:** Mierins Sprüd
 * **Type:** characters
 
-<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_04.png"><img alt="Chad Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_04.png" /></a>
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_04.png"><img alt="Mierins Sprüd" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_04.png" /></a>
 
 
 ## Enviroments concept art
+
+### Environment_01
+* **Title:** Mierins' office
+* **Type:** environment
+
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_environment_01.png"><img alt="Mierins office concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Environment/concept_environment_01.png" /></a>
 
 ### Environment_02
 * **Title:** Bubble forest
 * **Type:** environment
 
-![Action Wheel Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_environment_02.png)
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_environment_02.png"><img alt="Bubble Forest Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Environment/concept_environment_02.png" /></a>
 
 ## Interfaces concept art
 
