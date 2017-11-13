@@ -94,6 +94,8 @@ Action wheel (only interacting with scenario) | Inspect, interact, talk |
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
 
+![Gameplay screen](https://github.com/ShadowOfDragons/AustraNlia/blob/master/Mockups/mockup_gameplay_screen_01.png)
+
 ## **Dialog Screen**
 
 Appears when using the "Talk" action from the wheel action menu with a character.
