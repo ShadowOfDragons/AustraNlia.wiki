@@ -51,31 +51,32 @@ Table of content |
 ### UI_01
 * **Title:** Action Wheel
 * **Type:** UI 
-![Action Wheel Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_01.png)
+
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_01.png"><img alt="Action Wheel" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/UserInterface/concept_ui_01.png" /></a>
 
 ### UI_02
-* **Title:** Dialog Box
-* **Type:** UI
-
-![Dialog Box Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_03.png)
-
-### UI_03
-* **Title:** Inventory
-* **Type:** UI
-
-![Inventory Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_04.png)
-
-### UI_04
 * **Title:** Opened Tablet
 * **Type:** UI
 
-![Opened Tablet Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_02.png)
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_02.png"><img alt="Opened Tablet" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/UserInterface/concept_ui_02.png" /></a>
+
+### UI_03
+* **Title:** Dialog Box
+* **Type:** UI
+
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_03.png"><img alt="Dialog Box" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/UserInterface/concept_ui_03.png" /></a>
+
+### UI_04
+* **Title:** Inventory
+* **Type:** UI
+
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_04.png"><img alt="Inventory" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/UserInterface/concept_ui_04.png" /></a>
 
 ### UI_05
 * **Title:** Closed Tablet
 * **Type:** UI
 
-![Closed Tablet Concept](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_05.png)
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_05.png"><img alt="Closed Tablet" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/UserInterface/concept_ui_05.png" /></a>
 
 //TO DO Add concept Art
 
