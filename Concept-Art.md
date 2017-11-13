@@ -1,7 +1,7 @@
 Table of content | 
 ---------------- | 
 [Characters](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#characters-concept-art)
-[Enviroments](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#enviroments-concept-art)
+[Environments](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#enviroments-concept-art)
 [Interfaces](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#interfaces-concept-art)
 [Props](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#props-concept-art)
 
@@ -32,7 +32,7 @@ Table of content |
 <a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_04.png"><img alt="Mierins Sprüd" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_04.png" /></a>
 
 
-## Enviroments concept art
+## Environments concept art
 
 ### Environment_01
 * **Title:** Mierins' office
