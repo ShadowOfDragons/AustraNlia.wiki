@@ -11,7 +11,7 @@ Table of content |
 * **Title:** Chad Cosay
 * **Type:** characters
 
-<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_01.png"><img alt="Chad Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_01.png" /></a>
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/character_01_presentation.png"><img alt="Chad Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/character_01_presentation.png" /></a>
 
 ### Character_02
 * **Title:** Íca (Valisa Beltte)
