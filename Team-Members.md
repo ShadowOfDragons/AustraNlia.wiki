@@ -1,3 +1,5 @@
+![Logo](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/logo.png)
+
 ## Anna Plaza
 2D general artist, animator and writer.
 
