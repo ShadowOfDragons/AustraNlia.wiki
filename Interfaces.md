@@ -109,6 +109,8 @@ If the conversation is over, returns to Gameplay screen.
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
 
+![Dialog Screen](https://github.com/ShadowOfDragons/AustraNlia/blob/master/Mockups/mockup_gameplay_screen_02.png)
+
 ## **Pause screen**
 
 Appears when ESC is pressed or the tablet icon is pressed with LMB.
