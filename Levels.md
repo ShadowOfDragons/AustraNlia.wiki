@@ -49,3 +49,4 @@ Sound | S_08 | s_08_pillow.wav |
 
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
+![Mockups](https://github.com/ShadowOfDragons/AustraNlia/blob/master/Mockups/mockup_gameplay_screen_01.png)
