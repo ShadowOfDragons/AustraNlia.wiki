@@ -43,7 +43,7 @@ Cancel button | Cancel changes and return to previous screen |
 Options title | - |
 
 //TODO Add images (mockups, placeholders, posible versions and final version)
-
+![Options layout](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/layout_options_screen_01.png)
 ![Options mockup](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/mockup_options_screen_01.png)
 
 ## Controls menu
