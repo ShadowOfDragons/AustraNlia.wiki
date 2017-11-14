@@ -68,8 +68,21 @@ ENTER DIALOG SCREEN
 [CHAD options:]
 
 1. -"What happens exactly inside the Bubble Forests?"
-2. -"
-3. -"
+2. -"Wouldn't be a serious negligence from the government to let an entire town die?"
+3. -"Do you need a hand with anything else?"
+
+[MIERINS answers:]
+
+1. -"Do I look like an expert on the subject? How about you ask your father about whie you're at it?"
+2. -"Before Gerler that would be unthinkable. Nowadays everything is going to shit and nobody gives a damn about it. Who knows, maybe they only want to force our population to move or maybe there is a big conspiration going on. I want you to get all the information you can."
+3. -"One more handless joke and you're fired.
+
+[CHAD options:]
+
+1. RETURN TO PREVIOUS OPTIONS
+2. RETURN TO PREVIOUS OPTIONS
+3. -"Sorry, it won't happen again. *(Keep job)*
+4. -"And how will you write my letter of dissmissal? *(YOLO)*
 
 //Although your father doesn't look the type of guy would spend his time with his family
 
