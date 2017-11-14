@@ -32,3 +32,7 @@ Pause menu | LMB (on menu icon) | Esc |
 ### **Types of player:**
 
 Our games is primarily focused for "Explorer" type of players. It provides a fully fleshed world with unforgettable characters. Players will enjoy their time while they discover this world interacting with the environment, talking with characters and finding out interesting secrets.
+
+### **Flow:**
+
+The story will be the main hook for the player into the game. It will keep them entertained and engaged with the characters and the gameplay. The puzzles will serve as a diversion, to not tire the player with only reading.
