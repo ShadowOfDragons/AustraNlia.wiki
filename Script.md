@@ -87,19 +87,19 @@ EXIT DIALOG SCREEN
 
 ***
 
-MIERINS: -"Before you go, I prepared an update for your Omni-Pad with crucial information about your task, it will record the people you meet and bits of information about them and what you discover. It's stored in the cabin at your left"
+**MIERINS**: -"Before you go, I prepared an update for your Omni-Pad with crucial information about your task, it will record the people you meet and bits of information about them and what you discover. It's stored in the cabin at your left"
 
-CHAD: -"That's really nice from you! Wait... The one with the lock? Are you kidding me?"
+**CHAD**: -"That's really nice from you! Wait... The one with the lock? Are you kidding me?"
 
-MIERINS: -"It's a secret to everybody! I am trusting you with vital information that no one must know and I have to take lots of precatuions! Also I totally didn't lose the key! It just... lost sight of it while feeding Daniel."
+**MIERINS**: -"It's a secret to everybody! I am trusting you with vital information that no one must know and I have to take lots of precatuions! Also I totally didn't lose the key! It just... lost sight of it while feeding Daniel."
 
-CHAD: -"The sea cucumber...? Riiight. Let's see if I can find that key..."
+**CHAD**: -"The sea cucumber...? Riiight. Let's see if I can find that key..."
 
-MIERINS: -"Consider it a test. Let's see if you rise to the challenge."
-
-
+**MIERINS**: -"Consider it a test. Let's see if you rise to the challenge."
 
 
+
+### GUIDE HOW TO WRITE SCRIPT
 
 Write the level script including:
 * Headers: ### X. INT. SCENARIO, LOCATION - TIME
