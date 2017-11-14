@@ -1,20 +1,20 @@
-### **The newspaper's office:**
-* **Level type:** 
+## **The newspaper's office:**
+### Level type: 
 
 Tutorial
 
-* **Description:** 
+### Description: 
 
 Small room with futuristic furnishment. In the background wall will be the entrance. Forward wall there is a windows showing a landscape hologram and a virtual clock over some holographic photographs at the right. On the ceiling there is a lamp hangging over the newspaper's director and a duck taped fire alarm. On the floor there are a couple of carpets. The newspaper's boss table has a hologram newspaper and a box on the table. The boss sits at the left side of the table on his chair. In the front there is a drawer with a trophy at the top.
 
 At the boss' side lays is his faithful pet, a sea cucumber named Daniel. At the right side of the room there is a red sofa with blue pillows and a coat rack with the boss' jacket. On the right wall there's an hologram with information about old employees and conspiracy theories. Below there's a table with some old books that hide a secret compartment. On the floor there are a couple of white and yellow triangular carpets.
 
 
-* **Characters:** 
+### Characters: 
 
 Chad Cosay (main character), Mierins Sprüd (npc)
 
-* **Objectives:** 
+### Objectives: 
 
 In this scenario, the player will lear the basic actions of the game, like interacting with the environment, talking with characters, small decisions and puzzle resolution.
 
@@ -26,15 +26,15 @@ The player has to inspect those papers to learn that some substances will trigge
 
 After recovering the Omni-pad, the player is free to stay in the level exploring and talking with Mierins (who will be more or less responsive depending on the player's past actions), or the exit the level.
 
-* **Progress:**
+### Progress:
 
 The player will have learn't how to move and interact in the game, plus obtaining critical information about his objective and world lore. After exiting the level, the player will be moved to Taramar central city, where they will have access to another playable character, special abilities, new areas and new challenges.
 
-* **Items:**
+### Items:
 
 The items the player can add to their inventory are: an old cigarette, a lighter, a bottle of whiskey, papers of "How to take care of a healthy and happy sea cucumber", and a key.
 
-* **Music & Sound Effects:**
+### Music & Sound Effects:
 
 Type | Reference | Name |
 ---- | --------- | ---- |
