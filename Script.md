@@ -115,9 +115,9 @@ ENTER DIALOG SCREEN
 [MIERINS answers:]
 
 1. -"Weren't you paying attention? They clean the air and protect the trees. If you want details ask your father."
-2. -"I already told you. Corruption is sprouting up from everywhere and nobody cares. So bring me enough material to get the best exclusive!
-3. -"Personal investigations... And also ex-workers who thought themselves smartasses and made stupid jokes regarding my arms.
-4.- "Quit bothering me and get to work!"
+2. -"I already told you. Corruption is sprouting up from everywhere and nobody cares. So bring me enough material to get the best exclusive!"
+3. -"Personal investigations... And also ex-workers who thought themselves smartasses and made stupid jokes regarding my arms."
+4. -"Quit bothering me and get to work!"
 
 EXIT DIALOG SCREEN
 
