@@ -46,7 +46,4 @@ Sound | S_06 | s_06_lock_open.wav |
 Sound | S_07 | s_07_water_bubbles.wav |
 Sound | S_08 | s_08_pillow.wav |
 
-
-
-//TODO Add images (mockups, placeholders, posible versions and final version)
 ![Mockups](https://github.com/ShadowOfDragons/AustraNlia/blob/master/Mockups/mockup_gameplay_screen_01.png)
