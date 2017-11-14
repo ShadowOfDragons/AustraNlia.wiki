@@ -145,22 +145,14 @@ After successfully obtaining the bottle of whiskey, **CHAD** aproaches the sea c
 
     **CHAD**: -"Sorry, there was a bug and I wanted to scare it away."
 
+    **CHAD** gives the whiskey to the sea cucumber, making it throw up the key. He grabs the key and uses it to open the locked cabin.
+
+    **MIERINS**: -"Ah, you found the key. Not bad at all. Now if you connect that piece to your Omni-Pad, it will display the data I collected previously. Once you have finished you can leave my office. And get to work immeadiatly!"
+
+    **CHAD** leaves the office.
+
 2. There is a cardboard box near **MIERINS**. **CHAD** can put it on his head.
 
-    **MIERINS**: -"Wait. The hell do you think you are?! You've crossed the line boy!"
+    **MIERINS**: -"Wait. The hell do you think you are?! You've crossed the line boy! Rest assured that you're not getting your paycheck after this!"
 
-
-
-### GUIDE HOW TO WRITE SCRIPT
-
-Write the level script including:
-* Headers: ### X. INT. SCENARIO, LOCATION - TIME
-* Names: CHARACTER TALKING
-* Dialogs: -"BLAHBALBHABA"
-* Actions: throw bottle
-* Transitions: LIGHTS OUT
-
-### COOL PHRASES WAITING TO BE PUT ON SCRIPT
-//Here comes the awesome Chad! Ready to give you hand and slap your problems away!
-
-//Although your father doesn't look the type of guy would spend his time with his family
+    **CHAD** gives the whiskey to the sea cucumber, making it throw up the key. He grabs the key and uses it to open the locked cabin. He inserts the piece that was inside the cabin on his Omni-Pad. In the end he exits the office leaving **MIERINS** with the box on his head.
