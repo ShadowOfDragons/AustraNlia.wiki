@@ -105,6 +105,20 @@ ENTER DIALOG SCREEN
 
 **MIERINS**: -"Be quick about it."
 
+[CHAD options:]
+
+1. -"Could you tell me again about the Bubble Forests?"
+2. -"So exactly why does the government want to kill us?"
+3. *(If inspected conspiracy panel)* -"I've seen that panel you have over there. Who are all those people?"
+4. -"I should go." *(End conversation)*
+
+[MIERINS answers:]
+
+1. -"
+2. -"
+3. -"
+4.- "Quit bothering me and get to work!"
+
 ### GUIDE HOW TO WRITE SCRIPT
 
 Write the level script including:
