@@ -49,6 +49,20 @@ ENTER DIALOG SCREEN
 
 **MIERINS**: -"Well, well, well. Now I am willing to explain your job. You've heard of the Bubble Forests? Yeah those domes that clean the air and protect the forests from that damn invasive plant. As you should know, your father is the Maintenance Director of the capital, and that is the one and only reason you are here."
 
+**CHAD**: *(happy)* -"Yeah, I have contacts in high places!"
+
+**MIERINS**: -"And yet you're stuck in this poky old town. Your father has no care for you."
+
+**MIERINS**: -"Whatever... Witheller has so little importance that even the Bubble Forests have stopped receiving maintenance from the capital. Imagine it! We have been left to die!"
+
+**CHAD**: *(hopeful)* -"So... You want me to go to Taramar, search for my dad and beg him to do something to save the town?"
+
+**MIERINS**: -"No. I want you to find out the reasons why there isn't anybody taking care of our Bubble Forests. I want the exclusive! Imagine the scandal that would come out of this!"
+
+**CHAD**: *(bewildered)* -"Oh... I supose that's also nice... Will I get paid?"
+
+
+
 //Although your father doesn't look the type of guy would spend his time with his family
 
 Write the level script including:
