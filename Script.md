@@ -91,15 +91,15 @@ EXIT DIALOG SCREEN
 
 **CHAD**: -"That's really nice from you! Wait... The one with the lock? Are you kidding me?"
 
-**MIERINS**: -"It's a secret to everybody! I am trusting you with vital information that no one must know and I have to take lots of precatuions! Also I totally didn't lose the key! It just... lost sight of it while feeding Daniel."
+**MIERINS**: -"It's a secret to everybody! I am trusting you with vital information that no one must know and I have to take lots of precatuions! Also I totally didn't lose the key! It just... lost sight of it while feeding Daniel... Yeah, while I was also reading those manuals about sea cucumbers."
 
 **CHAD**: -"The sea cucumber...? Riiight. Let's see if I can find that key..."
 
 **MIERINS**: -"Consider it a test. Let's see if you rise to the challenge."
 
-***
-
 If Chad talks again with MIERINS.
+
+***
 
 ENTER DIALOG SCREEN
 
@@ -114,10 +114,42 @@ ENTER DIALOG SCREEN
 
 [MIERINS answers:]
 
-1. -"
-2. -"
-3. -"
+1. -"Weren't you paying attention? They clean the air and protect the trees. If you want details ask your father."
+2. -"I already told you. Corruption is sprouting up from everywhere and nobody cares. So bring me enough material to get the best exclusive!
+3. -"Personal investigations... And also ex-workers who thought themselves smartasses and made stupid jokes regarding my arms.
 4.- "Quit bothering me and get to work!"
+
+EXIT DIALOG SCREEN
+
+***
+
+**CHAD** inspects the manuals and learns that some substances trigger the animal's defense mechanism. He goes to grab a bottle of whiskey, but **MIERINS** hears him stepping on the broken crystal.
+
+**MIERINS:** -"Who gave you permission to sniff around my closets?!"
+
+**CHAD** grabs a carpet to cover the crystals.
+
+If **CHAD** grabs one in Mierins sights:
+
+**MIERINS:** -"What the hell are you doing boy? Leave that immediatly!"
+
+After successfully obtaining the bottle of whiskey, **CHAD** aproaches the sea cucumber to feed it but **MIERINS** sees him.
+
+**MIERINS:** -"If you value your job and your personal integrity, you better not do what I'm thinking you're going to do."
+
+**CHAD** has to options to proceed:
+
+1. **MIERINS** is reading an hologram. **CHAD** can move it to one side so **MIERINS** doesn't see him approach the sea cucumber.
+
+    **MIERINS**: -"What are you doing? Stop that!"
+
+    **CHAD**: -"Sorry, there was a bug and I wanted to scare it away."
+
+2. There is a cardboard box near **MIERINS**. **CHAD** can put it on his head.
+
+    **MIERINS**: -"Wait. The hell do you think you are?! You've crossed the line boy!"
+
+
 
 ### GUIDE HOW TO WRITE SCRIPT
 
