@@ -78,8 +78,18 @@ Table of content |
 
 <a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_ui_05.png"><img alt="Closed Tablet" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/UserInterface/concept_ui_05.png" /></a>
 
-//TO DO Add concept Art
-
 ## Props concept art
+
+### Prop_01
+* **Title:** Cigarette
+* **Type:** Props
+
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_prop_01.png"><img alt="Cigarette" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Props/concept_prop_01.png" /></a>
+
+### Prop_02
+* **Title:** Lighter
+* **Type:** Props
+
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_prop_02.png"><img alt="Cigarette" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Props/concept_prop_02.png" /></a>
 
 [Go back to the top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art)
