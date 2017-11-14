@@ -57,11 +57,19 @@ ENTER DIALOG SCREEN
 
 **CHAD**: *(hopeful)* -"So... You want me to go to Taramar, search for my dad and beg him to do something to save the town?"
 
-**MIERINS**: -"No. I want you to find out the reasons why there isn't anybody taking care of our Bubble Forests. I want the exclusive! Imagine the scandal that would come out of this!"
+**MIERINS**: -"No. I want you to find out the reasons why there isn't anybody taking care of our Bubble Forests. I want the exclusive! Imagine the scandal that could come out of this!"
 
 **CHAD**: *(bewildered)* -"Oh... I supose that's also nice... Will I get paid?"
 
+**MIERINS**: *(annoyed)* -"Yes... since you mentioned it."
 
+**MIERINS**: -"If you got any question, you better ask them before leaving or I run out of patience."
+
+[CHAD options:]
+
+1. -"What happens exactly inside the Bubble Forests?"
+2. -"
+3. -"
 
 //Although your father doesn't look the type of guy would spend his time with his family
 
