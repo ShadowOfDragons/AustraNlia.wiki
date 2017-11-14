@@ -10,8 +10,6 @@
 2. *(neutral)* -"Chad."
 3. *(rude)* -"It's me, myself, and I."
 
-//Here comes the awesome Chad! Ready to give you hand and slap your problems away!
-
 [MIERINS answers:]
 
 1. *(a little bit polite)* -"Come in and don't make me wait more."
@@ -70,6 +68,7 @@ ENTER DIALOG SCREEN
 1. -"What happens exactly inside the Bubble Forests?"
 2. -"Wouldn't be a serious negligence from the government to let an entire town die?"
 3. -"Do you need a hand with anything else?"
+4. -"I should go." *(End conversation)*
 
 [MIERINS answers:]
 
@@ -84,7 +83,23 @@ ENTER DIALOG SCREEN
 3. -"Sorry, it won't happen again. *(Keep job)*
 4. -"And how will you write my letter of dissmissal? *(YOLO)*
 
-//Although your father doesn't look the type of guy would spend his time with his family
+EXIT DIALOG SCREEN
+
+***
+
+MIERINS: -"Before you go, I prepared an update for your Omni-Pad with crucial information about your task, it will record the people you meet and bits of information about them and what you discover. It's stored in the cabin at your left"
+
+CHAD: -"That's really nice from you! Wait... The one with the lock? Are you kidding me?"
+
+MIERINS: -"It's a secret to everybody! I am trusting you with vital information that no one must know and I have to take lots of precatuions! Also I totally didn't lose the key! It just... lost sight of it while feeding Daniel."
+
+CHAD: -"The sea cucumber...? Riiight. Let's see if I can find that key..."
+
+MIERINS: -"Consider it a test. Let's see if you rise to the challenge."
+
+
+
+
 
 Write the level script including:
 * Headers: ### X. INT. SCENARIO, LOCATION - TIME
@@ -92,3 +107,8 @@ Write the level script including:
 * Dialogs: -"BLAHBALBHABA"
 * Actions: throw bottle
 * Transitions: LIGHTS OUT
+
+### COOL PHRASES WAITING TO BE PUT ON SCRIPT
+//Here comes the awesome Chad! Ready to give you hand and slap your problems away!
+
+//Although your father doesn't look the type of guy would spend his time with his family
