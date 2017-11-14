@@ -12,7 +12,7 @@ At the boss' side lays is his faithful pet, a sea cucumber named Daniel. At the 
 
 ### Characters: 
 
-Chad Cosay (main character), Mierins Sprüd (npc)
+Chad Cosay (main character), Mierins Sprüd (npc).
 
 ### Objectives: 
 
