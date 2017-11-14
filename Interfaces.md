@@ -23,7 +23,6 @@ Exit to desktop button | Close game and return to desktop |
 Development team info | - |
 Characters striking a pose in the background | - |
 
-//TODO Add images (mockups, placeholders, posible versions and final version)
 ![Menu mockup](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/mockup_title_screen_01.png)
 
 ## **Options menu**
@@ -42,7 +41,6 @@ Accept button | Accept changes and return to previous screen |
 Cancel button | Cancel changes and return to previous screen |
 Options title | - |
 
-//TODO Add images (mockups, placeholders, posible versions and final version)
 ![Options layout](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/layout_options_screen_01.png)
 ![Options mockup](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/mockup_options_screen_01.png)
 
@@ -60,8 +58,6 @@ Cancel button | Cancel changes and return to previous screen |
 Sensibility slider (only mouse tab) | Change cursor speed |
 Invert left and right toggle (only mouse tab) | Inverts mouse buttons |
 
-//TODO Add images (mockups, placeholders, posible versions and final version)
-
 ![Mouse controls](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/layout_controls_screen_01.png)
 ![Keyboard controls](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/layout_controls_screen_02.png)
 
@@ -77,8 +73,6 @@ Roles in project | - |
 Software used | - |
 Return button | Returns to Main menu screen |
 
-//TODO Add images (mockups, placeholders, posible versions and final version)
-
 ## **Gameplay Screen**
 
 Appears if used the "New game" or "Load game" buttons in the Main menu.
@@ -91,8 +85,6 @@ Inventory bar | Use items |
 Character change icon | Change character|
 Menu icon | Open pause menu |
 Action wheel (only interacting with scenario) | Inspect, interact, talk |
-
-//TODO Add images (mockups, placeholders, posible versions and final version)
 
 ![Gameplay screen](https://github.com/ShadowOfDragons/AustraNlia/blob/master/Mockups/mockup_gameplay_screen_01.png)
 
@@ -108,8 +100,6 @@ Dialog | Advance text |
 Choices | Select between given options |
 
 If the conversation is over, returns to Gameplay screen.
-
-//TODO Add images (mockups, placeholders, posible versions and final version)
 
 ![Dialog Screen](https://github.com/ShadowOfDragons/AustraNlia/blob/master/Mockups/mockup_gameplay_screen_02.png)
 
@@ -131,7 +121,5 @@ Character's relationships (only glossary tab) | - |
 Save game button (only options tab) | Saves current progress |
 Options button (only options tab) | Access "Options" menu screen |
 Exit to main menu (only options tab) | Exits to "Main menu" screen |
-
-//TODO Add images (mockups, placeholders, posible versions and final version)
 
 [Go back to the top](https://github.com/ShadowOfDragons/AustraNlia/wiki/Interfaces)
