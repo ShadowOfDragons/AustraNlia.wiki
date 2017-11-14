@@ -72,7 +72,7 @@ ENTER DIALOG SCREEN
 
 [MIERINS answers:]
 
-1. -"Do I look like an expert on the subject? How about you ask your father about whie you're at it?"
+1. -"Do I look like an expert on the subject? How about you ask your father about while you're at it?"
 2. -"Before Gerler that would be unthinkable. Nowadays everything is going to shit and nobody gives a damn about it. Who knows, maybe they only want to force our population to move or maybe there is a big conspiration going on. I want you to get all the information you can."
 3. -"One more handless joke and you're fired.
 
@@ -97,7 +97,13 @@ EXIT DIALOG SCREEN
 
 **MIERINS**: -"Consider it a test. Let's see if you rise to the challenge."
 
+***
 
+If Chad talks again with MIERINS.
+
+ENTER DIALOG SCREEN
+
+**MIERINS**: -"Be quick about it."
 
 ### GUIDE HOW TO WRITE SCRIPT
 
