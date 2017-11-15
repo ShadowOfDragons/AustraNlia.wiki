@@ -10,6 +10,8 @@
 
 [Levels](https://github.com/ShadowOfDragons/AustraNlia/wiki/Levels)
 
+* [Tutorial: The newspaper's office](https://github.com/ShadowOfDragons/AustraNlia/wiki/Tutorial:-The-newspaper's-office)
+
 [Game Progress](https://github.com/ShadowOfDragons/AustraNlia/wiki/Game-Progress)
 
 [Characters (Datasheet)](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet))
