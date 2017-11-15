@@ -39,4 +39,4 @@ The story will be the main hook for the player into the game. It will keep them 
 
 ### **Save game and checkpoints:**
 
-After completing an important task or making a decision, the game will automatically save. Also, when exiting the game, it will be saved automatically. The player can't save manually. We want to make sure that the player's progress is never lost, but we also want to make sure that the player doesn't cheat when making decisions (for example, by saving before an important decision and if the results it's not the desired, then reloading a previous save and choosing again).
+After completing an important task or making a decision, the game will automatically save. Also, when exiting the game via the pause menu, it will be saved automatically. The player can't save manually. We want to make sure that the player's progress is never lost, but we also want to make sure that the player doesn't cheat when making decisions (for example, by saving before an important decision and if the results it's not the desired, then reloading a previous save and choosing again).
