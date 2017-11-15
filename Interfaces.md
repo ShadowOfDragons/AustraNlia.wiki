@@ -50,7 +50,7 @@ Appears when using "Controls" button on the Options Menu.
 
 Displays | Action |
 -------- | ------ |
-Action and it's assigned key | Change assigned key |
+Action and its assigned key | Change assigned key |
 Mouse button | Access mouse options tab |
 Keyboard button | Access keyboard options tab |
 Accept button | Accept changes and return to previous screen |
