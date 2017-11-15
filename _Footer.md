@@ -1,1 +1,1 @@
-totemtreegames@gmail.com | [Twitter](https://twitter.com/TotemTreeGames) | [License](https://github.com/ShadowOfDragons/AustraNlia/blob/master/LICENSE)
+[totemtreegames@gmail.com](https://github.com/ShadowOfDragons/AustraNlia/wiki/Development-Team#contact-details) | [Twitter](https://twitter.com/TotemTreeGames) | [License](https://github.com/ShadowOfDragons/AustraNlia/blob/master/LICENSE)
