@@ -1,4 +1,4 @@
-The story is the main incentive of the game, and the we think that best way to learn about the world and it's people is through dialogs and character interactions. This way, the player feels engaged and can ask about the topics that interest them more, which is far more enjoyable than simply reading from a book in-game.
+The story is the main incentive of the game, and the we think that best way to learn about the world and its people is through dialogs and character interactions. This way, the player feels engaged and can ask about the topics that interest them more, which is far more enjoyable than simply reading from a book in-game.
 
 This is why we have written extensive dialogs between the non-playable characters and the player. While the non-playable characters serve as vessels and givers of information for the player, each one has a unique personality, which really shows when engaging in conversation with them. They even react to the player's chosen reponses and actions, changing their demeanor towards them.
 
