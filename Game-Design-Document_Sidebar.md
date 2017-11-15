@@ -36,6 +36,6 @@
 
 [Concept Art](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art)
 
-[Team Members](https://github.com/ShadowOfDragons/AustraNlia/wiki/Team-Members)
+[Development Team](https://github.com/ShadowOfDragons/AustraNlia/wiki/Development-Team)
 
 [Production Details](https://github.com/ShadowOfDragons/AustraNlia/wiki/Production-Details)
