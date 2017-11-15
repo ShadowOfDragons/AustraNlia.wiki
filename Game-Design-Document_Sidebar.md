@@ -24,6 +24,8 @@
 
 [Script](https://github.com/ShadowOfDragons/AustraNlia/wiki/Script)
 
+* [1. INT. MIERINS' OFFICE, NEWSPAPER'S OFFICE - DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/1.-INT.-MIERIN'S-OFFICE,-NEWSPAPER'S-OFFICE---DAY)
+
 [Achievements](https://github.com/ShadowOfDragons/AustraNlia/wiki/Achievements)
 
 [Music and Sounds](https://github.com/ShadowOfDragons/AustraNlia/wiki/Music-and-sounds)
