@@ -48,7 +48,7 @@ Table of contents |
 
 * **Name:** s_05_book_rub.wav
 * **Type:** Sound
-* **Description:** Book being moved out of it's spot.
+* **Description:** Book being moved out of its spot.
 * **Reference:** S_05
 
 ***
