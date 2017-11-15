@@ -1,5 +1,9 @@
 ![Logo](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/logo.png)
 
+**E-mail:** totemtreegames@gmail.com
+
+**Twitter:** https://twitter.com/TotemTreeGames
+
 ## Anna Plaza
 2D general artist, animator and writer.
 
