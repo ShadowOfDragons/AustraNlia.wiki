@@ -1,5 +1,7 @@
 ![Logo](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/logo.png)
 
+## Contact details
+
 **E-mail:** totemtreegames@gmail.com
 
 **Twitter:** https://twitter.com/TotemTreeGames
