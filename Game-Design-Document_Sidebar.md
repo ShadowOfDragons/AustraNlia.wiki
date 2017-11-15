@@ -25,6 +25,10 @@
 [Script](https://github.com/ShadowOfDragons/AustraNlia/wiki/Script)
 
 * [1. INT. MIERINS' OFFICE, NEWSPAPER'S OFFICE - DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/1.-INT.-MIERIN'S-OFFICE,-NEWSPAPER'S-OFFICE---DAY)
+* [2. EXT. CENTRAL SQUARE, TARAMAR. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/2.-EXT.-CENTRAL-SQUARE,-TARAMAR.-DAY)
+* [3. EXT. ENTRANCE, BUBBLE FOREST. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/3.-EXT.-ENTRANCE,-BUBBLE-FOREST.-DAY)
+* [4. INT. MAIN ROOM, DAN MOIROM'S FANCLUB. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/4.-INT.-MAIN-ROOM,-DAN-MOIROM'S-FANCLUB.-DAY)
+* [5. INT. GREMORE'S WORKSHOP, SECRET HIDEOUT. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/5.-INT.-GREMORE'S-WORKSHOP,-SECRET-HIDEOUT.-DAY)
 
 [Achievements](https://github.com/ShadowOfDragons/AustraNlia/wiki/Achievements)
 
