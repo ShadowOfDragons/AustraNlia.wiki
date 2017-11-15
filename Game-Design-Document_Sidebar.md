@@ -11,6 +11,10 @@
 [Levels](https://github.com/ShadowOfDragons/AustraNlia/wiki/Levels)
 
 * [Tutorial: The newspaper's office](https://github.com/ShadowOfDragons/AustraNlia/wiki/Tutorial:-The-newspaper's-office)
+* [Level 1: Central Taramar](https://github.com/ShadowOfDragons/AustraNlia/wiki/Level-1:-Central-Taramar)
+* [Level 2: Bubble Forest](https://github.com/ShadowOfDragons/AustraNlia/wiki/Level-2:-Bubble-Forest)
+* [Level 3: Dan Moirom's Fanclub](https://github.com/ShadowOfDragons/AustraNlia/wiki/Level-3:-Dan-Moirom's-Fanclub)
+* [Level 4: Gremore's Workshop](https://github.com/ShadowOfDragons/AustraNlia/wiki/Level-4:-Gremore's-Workshop)
 
 [Game Progress](https://github.com/ShadowOfDragons/AustraNlia/wiki/Game-Progress)
 
