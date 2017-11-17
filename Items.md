@@ -9,12 +9,12 @@ Lighter | A relic from the past. It has fallen on disuse since the tobacco prohi
 Bottle of whiskey | A bottle full of liquor. It looks expensive and it has a strong smell despite of being sealed. |
 "How to take care of a healthy and happy sea cucumber" manual | A pamphlet detailing the life of a sea cucumber. It says that when threatened the animal will throw up its own entrails to fake death. It also mentions that feeding it certain substances will provoke the same reaction. |
 Key of locked cabin | The key of the locked cabin in Mierins' office. |
+Carpets | It's smooth and kinda muffles sound. |
 
 **Interactable:** Character's thoughts on the scenario.
 
 Item name | Character | Description |
 --------- | --------- | ----------- |
-Carpets | Chad | It wouldn't hurt to wash them every now and then. |
 Conspiracy panel | Chad | Full of nonsense. Just add that the moon landing was fake while you're at it. |
 Dead Forked Seever | Mierins | I don't know how to take care of plants. Why do you think I have a fake bonsai? |
 Sea cucumber | Mierins | Its name is Daniel. |
