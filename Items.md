@@ -23,4 +23,4 @@ Old book | Chad | Weird symbols on an old book cover? Not mysterious at all. |
 Painting above Mierins | Mierins | It's called *There's not enough pink in that green* because that's what the artist screamed when throwing the painting through the window. Some say it's incomplete because some parts lack color, but there are rumours that say it was going to be called something about *The color out of space* |
 Painting above the whiskey cabin | Chad | Made by... Nathan Greenhill? Pfff, probably not known even in his own home. |
 Wall crack | Chad | How does that still stand? |
-Surveillance camera | Mierins | I can't let my guard down |
+Surveillance camera | Mierins | I can't let my guard down. |
