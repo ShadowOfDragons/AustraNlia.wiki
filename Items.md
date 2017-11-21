@@ -24,3 +24,9 @@ Painting above Mierins | Mierins | It's called *There's not enough pink in that 
 Painting above the whiskey cabin | Chad | Made by... Nathan Greenhill? Pfff, probably not known even in his own home. |
 Wall crack | Chad | How does that still stand? |
 Surveillance camera | Mierins | I can't let my guard down. |
+Holographic barrier | Chad | Isn't this too exaggerated? |
+Duct taped fire alarm | Chad | How is it going to work if it's clogged? |
+Deep thought statue | Chad | Six times seven equal forty two. |
+Stickers | Chad | I wonder who glued those... |
+Mysterious marks | Chad | Are those claw marks? |
+Energy generator | Chad | That looks close to break. |
