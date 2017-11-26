@@ -29,7 +29,7 @@ Table of content |
 * **Title:** Mierins Sprüd
 * **Type:** characters
 
-<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_04.png"><img alt="Mierins Sprüd" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_04.png" /></a>
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/character_04_presentation.png"><img alt="Mierins Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/character_04_presentation.png" /></a>
 
 
 ## Environments concept art
