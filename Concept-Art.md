@@ -17,7 +17,7 @@ Table of content |
 * **Title:** Íca (Valisa Beltte)
 * **Type:** characters
 
-<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/character_character_02.png"><img alt="Ica Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/character_02_character_02.png" /></a>
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/character_02_presentation.png"><img alt="Íca Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/character_02_presentation.png" /></a>
 
 ### Character_03
 * **Title:** Gaedhbaal
