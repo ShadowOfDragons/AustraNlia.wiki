@@ -23,7 +23,7 @@ Table of content |
 * **Title:** Gaedhbaal
 * **Type:** characters
 
-<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_03.png"><img alt="Gaedhbaal" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_03.png" /></a>
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/character_03_presentation.png"><img alt="Gaedhbaal Character Concept" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/character_03_presentation.png" /></a>
 
 ### Character_04
 * **Title:** Mierins Sprüd
