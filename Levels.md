@@ -7,3 +7,5 @@ The levels will appear in this order, but the player is free to return any locat
 3. **[Level 2: Bubble Forest](https://github.com/ShadowOfDragons/AustraNlia/wiki/Level-2:-Bubble-Forest)**
 4. **[Level 3: Dan Moirom's Fanclub](https://github.com/ShadowOfDragons/AustraNlia/wiki/Level-3:-Dan-Moirom's-Fanclub)**
 5. **[Level 4: Gremore's Workshop](https://github.com/ShadowOfDragons/AustraNlia/wiki/Level-4:-Gremore's-Workshop)**
+
+![Level Design map](https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/level_design_map.png)
