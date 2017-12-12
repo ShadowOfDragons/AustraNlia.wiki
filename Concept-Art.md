@@ -1,7 +1,7 @@
 Table of content | 
 ---------------- | 
 [Characters](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#characters-concept-art)
-[Environments](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#enviroments-concept-art)
+[Environments](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#environments-concept-art)
 [Interfaces](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#interfaces-concept-art)
 [Props](https://github.com/ShadowOfDragons/AustraNlia/wiki/Concept-Art#props-concept-art)
 
