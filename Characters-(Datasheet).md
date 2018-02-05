@@ -9,7 +9,7 @@ Table of content |
 [Gaedhbaal](https://github.com/ShadowOfDragons/AustraNlia/wiki/Characters-(Datasheet)#gaedhbaal)
 
 ## Chad Cosay:
-<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_01.png"><img alt="Chad Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_01.png" width=153 vspace=50/></a>
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_01.png"><img alt="Chad Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/idle_chad.png" width=153 vspace=50/></a>
 
 ### Description: 
 
