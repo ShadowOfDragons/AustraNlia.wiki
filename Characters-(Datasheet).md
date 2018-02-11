@@ -38,7 +38,7 @@ Chad owns a omni-Pad that shows him information about the items he has right now
 He is one of the two playable characters. The player will be able to switch between Chad and the other one, Íca. Each character has their own abilities that complements the other, so they open new ways to solve problems and get different information.
 
 ## Íca (Valisa Beltte):
-<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_02.png"><img alt="Íca Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_02.png" width=153 vspace=25/></a>
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_02.png"><img alt="Íca Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/idle_ica.png" width=153 vspace=25/></a>
 
 ### Description:
 
