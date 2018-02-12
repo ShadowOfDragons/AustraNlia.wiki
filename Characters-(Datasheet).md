@@ -149,7 +149,7 @@ Not playable. He is needed to obtain information about the bubble forests and th
 //TODO Add images (moodboard, references, final concept)
 
 ## Mierins Sprüd:
-<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_04.png"><img alt="Mierins Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_04.png" width=306 vspace=50/></a>
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_04.png"><img alt="Mierins Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/idle_mierins.png" width=306 vspace=50/></a>
 
 ### Description:
 
