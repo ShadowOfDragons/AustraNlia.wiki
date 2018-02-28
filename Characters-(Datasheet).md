@@ -123,6 +123,8 @@ Dan Moirom is not a playable character. His photography will lead Íca and Chad 
 
 ## Jinrus Salbun:
 
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_05.png"><img alt="Jinrus Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_05.png" width=153 vspace=50/></a>
+
 ### Description:
 
 He is identical to Chad, but looks older than him. The only trait they dont share is the color of his hair, which is light brown. He wears bio-protection suit to enter the Bubble-Forest.
