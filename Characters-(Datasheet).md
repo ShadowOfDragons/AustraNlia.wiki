@@ -67,6 +67,8 @@ She has an omni-Pad, like Chad. It has no difference with the one that owns Chad
 She is a playable character once the player have passed the tutorial. Since that moment, she can be switched with Chad to complement their abilities.
 
 ## Félix Gremore:
+<a rel="alternate" href="https://github.com/ShadowOfDragons/AustraNlia/blob/master/ConceptArt/Characters/concept_character_06.png"><img alt="Chad Character Concept" align="right" src="https://github.com/ShadowOfDragons/AustraNlia/blob/master/WikiResources/concept_character_06.png" width=153 vspace=50/></a>
+
 ### Description:
 
 Gremore is a non playable character, his hair is gray...
