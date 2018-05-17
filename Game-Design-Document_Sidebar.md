@@ -11,8 +11,7 @@
 [Levels](https://github.com/ShadowOfDragons/AustraNlia/wiki/Levels)
 
 * [Tutorial: The newspaper's office](https://github.com/ShadowOfDragons/AustraNlia/wiki/Tutorial:-The-newspaper's-office)
-* [Level 1: Central Taramar](https://github.com/ShadowOfDragons/AustraNlia/wiki/Level-1:-Central-Taramar)
-* [Level 2: Bubble Forest](https://github.com/ShadowOfDragons/AustraNlia/wiki/Level-2:-Bubble-Forest)
+* [Level 1: Bubble Forest](https://github.com/ShadowOfDragons/AustraNlia/wiki/Level-1:-Bubble-Forest)
 
 [Game Progress](https://github.com/ShadowOfDragons/AustraNlia/wiki/Game-Progress)
 
@@ -22,8 +21,10 @@
 
 [Script](https://github.com/ShadowOfDragons/AustraNlia/wiki/Script)
 
-* [1. INT. MIERINS' OFFICE, NEWSPAPER'S OFFICE - DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/1.-INT.-MIERIN'S-OFFICE,-NEWSPAPER'S-OFFICE.-DAY)
-* [2. EXT. ENTRANCE, BUBBLE FOREST. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/3.-EXT.-ENTRANCE,-BUBBLE-FOREST.-DAY)
+* [1. INT. MIERINS' OFFICE, NEWSPAPER'S OFFICE. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/1.-INT.-MIERIN'S-OFFICE,-NEWSPAPER'S-OFFICE.-DAY)
+* [2. INT. RECEPTION, NEWSPAPER'S OFFICE. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/3.-EXT.-ENTRANCE,-BUBBLE-FOREST.-DAY)
+* [3. EXT. GREMORE STREET, TARAMAR. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/3.-EXT.-ENTRANCE,-BUBBLE-FOREST.-DAY)
+* [4. EXT. BUBBLE FOREST, TARAMAR. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/3.-EXT.-ENTRANCE,-BUBBLE-FOREST.-DAY)
 
 [Achievements](https://github.com/ShadowOfDragons/AustraNlia/wiki/Achievements)
 
