@@ -24,7 +24,7 @@
 * [1. INT. MIERINS' OFFICE, NEWSPAPER'S OFFICE. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/1.-INT.-MIERIN'S-OFFICE,-NEWSPAPER'S-OFFICE.-DAY)
 * [2. INT. RECEPTION, NEWSPAPER'S OFFICE. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/2.-INT.-RECEPTIONIST,-NEWSPAPER'S-OFFICE.-DAY)
 * [3. EXT. GREMORE STREET, TARAMAR. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/3.-EXT.-ENTRANCE,-BUBBLE-FOREST.-DAY)
-* [4. EXT. BUBBLE FOREST, TARAMAR. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/3.-EXT.-ENTRANCE,-BUBBLE-FOREST.-DAY)
+* [4. EXT. BUBBLE FOREST, TARAMAR. DAY](https://github.com/ShadowOfDragons/AustraNlia/wiki/4.-EXT.-BUBBLE-FOREST,-TARAMAR.-DAY)
 
 [Achievements](https://github.com/ShadowOfDragons/AustraNlia/wiki/Achievements)
 
